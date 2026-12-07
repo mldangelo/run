@@ -4618,5 +4618,160 @@
       "venue"
     ],
     "access": "public"
+  },
+  {
+    "id": "src-f727cce71830",
+    "url": "https://www.meetup.com/missionfunruns/events/317658657/",
+    "authority": "club",
+    "access": "public",
+    "roles": [
+      "event"
+    ]
+  },
+  {
+    "id": "src-623ad8410491",
+    "url": "https://www.tisf.com/events/island-run-club-dec-10",
+    "authority": "host",
+    "access": "public",
+    "roles": [
+      "event"
+    ]
+  },
+  {
+    "id": "src-ac16242bf789",
+    "url": "https://www.tisf.com/events/island-run-club-dec-17",
+    "authority": "host",
+    "access": "public",
+    "roles": [
+      "event"
+    ]
+  },
+  {
+    "id": "src-bf51d0a4c2e9",
+    "url": "https://luma.com/myi7xze0",
+    "authority": "club",
+    "access": "public",
+    "roles": [
+      "event"
+    ]
+  },
+  {
+    "id": "src-18e05bf076cb",
+    "url": "https://luma.com/vmhi7289",
+    "authority": "club",
+    "access": "public",
+    "roles": [
+      "event"
+    ]
+  },
+  {
+    "id": "src-dbcea04558cb",
+    "url": "https://www.heylo.com/g/75ea182e-9df2-4b4d-bc78-a2e299384993",
+    "authority": "club",
+    "access": "public",
+    "roles": [
+      "calendar",
+      "updates"
+    ]
+  },
+  {
+    "id": "src-d1fa1827958c",
+    "url": "https://www.heylo.com/event/03bc1075-caab-4686-a767-c7858d3df010",
+    "authority": "club",
+    "access": "public",
+    "roles": [
+      "event"
+    ]
+  },
+  {
+    "id": "src-4ce522d30eb0",
+    "url": "https://www.heylo.com/event/567bf15f-215c-4dad-bbfe-282b8e3b80b6",
+    "authority": "club",
+    "access": "login_for_events",
+    "roles": [
+      "event"
+    ]
+  },
+  {
+    "id": "src-9c8c0cf0eccf",
+    "url": "https://www.heylo.com/event/5510d5b9-da2a-4c97-b420-23070fa52ad5",
+    "authority": "club",
+    "access": "public",
+    "roles": [
+      "event"
+    ]
+  },
+  {
+    "id": "src-a88effe521c5",
+    "url": "https://www.heylo.com/event/-P4GjK4fKvKBZIM-J4l7",
+    "authority": "club",
+    "access": "public",
+    "roles": [
+      "updates"
+    ]
+  },
+  {
+    "id": "src-129557437340",
+    "url": "https://www.movemint.cc/events/yNDSyvs",
+    "authority": "host",
+    "access": "public",
+    "roles": [
+      "event",
+      "registration"
+    ]
+  },
+  {
+    "id": "src-62379fedbf66",
+    "url": "https://www.sfh3.com/runs/6623",
+    "authority": "club",
+    "access": "public",
+    "roles": [
+      "event"
+    ]
+  },
+  {
+    "id": "src-fd6659b07084",
+    "url": "https://www.meetup.com/founders-running-club/events/317631674/",
+    "authority": "club",
+    "access": "public",
+    "roles": [
+      "event"
+    ]
+  },
+  {
+    "id": "src-e40a98e3dc48",
+    "url": "https://fogcity.events/e/builders-who-run-sf-5k-377987",
+    "authority": "secondary",
+    "access": "public",
+    "roles": [
+      "event"
+    ]
+  },
+  {
+    "id": "src-a1b223c9f13b",
+    "url": "https://www.heylo.com/event/f62f3180-8c38-49bc-acfe-8305fd5e4490",
+    "authority": "club",
+    "access": "public",
+    "roles": [
+      "event"
+    ]
+  },
+  {
+    "id": "src-f3b4526c90ff",
+    "url": "https://www.heylo.com/event/-P7f0JL9cOHp4g0YkJ-a",
+    "authority": "secondary",
+    "access": "public",
+    "roles": [
+      "updates"
+    ]
+  },
+  {
+    "id": "src-5f76f5cb514b",
+    "url": "https://www.heylo.com/event/700eefbd-4e1d-4011-bf0b-8530a0324785",
+    "authority": "club",
+    "access": "public",
+    "roles": [
+      "event"
+    ]
   }
 ]
