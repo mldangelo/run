@@ -2562,17 +2562,20 @@
     "timezone": "America/Los_Angeles",
     "location": "Sports Basement Presidio, 610 Old Mason St, San Francisco",
     "source_id": "src-0b74582491f7",
-    "checked_on": "2026-11-23",
+    "checked_on": "2026-12-07",
     "status": "published",
-    "notes": "Gather at 9 a.m.; the run starts at 9:15. Holiday attire encouraged. The listing’s 11 p.m. end time looks like a mistake, so check with the host.",
+    "notes": "Gather at 9 AM for a 9:15 departure. Holiday attire is encouraged. Confirm the end time with the host.",
     "run_details": {
-      "cost": "Free"
+      "cost": "Free",
+      "meeting_point": "listed"
     },
     "location_info": {
       "area": "sf",
       "neighborhood": "Marina / Presidio",
       "directions_query": "Sports Basement Presidio, 610 Old Mason St, San Francisco"
-    }
+    },
+    "needs_review": true,
+    "research_notes": "December 7: the Presidio host page says December 13, meet at 9 AM, run at 9:15 from the Presidio store. The header still gives an 11 PM end and the body describes a morning run, so the end is omitted."
   },
   {
     "id": "evt-0ce5efaddcab",
@@ -3423,7 +3426,7 @@
     "ends_at_local": "2026-12-09T19:30",
     "timezone": "America/Los_Angeles",
     "source_id": "src-3fa029002a2f",
-    "checked_on": "2026-11-23",
+    "checked_on": "2026-12-07",
     "status": "published",
     "additional_source_ids": [
       "src-d80aa0f9fe18",
@@ -3484,7 +3487,7 @@
     "ends_at_local": "2026-12-08T08:00",
     "timezone": "America/Los_Angeles",
     "source_id": "src-f3aa9eab8a67",
-    "checked_on": "2026-11-23",
+    "checked_on": "2026-12-07",
     "status": "published",
     "additional_source_ids": [
       "src-06b3cf759d4a"
@@ -3512,7 +3515,7 @@
     "ends_at_local": "2026-12-08T20:00",
     "timezone": "America/Los_Angeles",
     "source_id": "src-e7800ae5ecfb",
-    "checked_on": "2026-11-23",
+    "checked_on": "2026-12-07",
     "status": "published",
     "additional_source_ids": [
       "src-06b3cf759d4a"
@@ -3540,7 +3543,7 @@
     "ends_at_local": "2026-12-09T19:00",
     "timezone": "America/Los_Angeles",
     "source_id": "src-daa1e15c2ea2",
-    "checked_on": "2026-11-23",
+    "checked_on": "2026-12-07",
     "status": "published",
     "additional_source_ids": [
       "src-06b3cf759d4a"
@@ -3580,7 +3583,7 @@
     "starts_at_local": "2026-12-10T18:00",
     "timezone": "America/Los_Angeles",
     "source_id": "src-06b3cf759d4a",
-    "checked_on": "2026-11-23",
+    "checked_on": "2026-12-07",
     "status": "unconfirmed",
     "needs_review": true,
     "additional_source_ids": [
@@ -3591,7 +3594,7 @@
     "run_details": {
       "meeting_point": "pending"
     },
-    "research_notes": "November 23: The public club calendar lists this run on Thursday, December 10, 2026 at 6 PM. Its event link (item 3121665) opens a member login page, so the meeting point, distance and attendance requirements were not visible. No details were borrowed from the November 19 art run."
+    "research_notes": "December 7: the public future calendar still lists Thursday, December 10, 2026 at 6 PM. Following the individual event link in the web reader requires member login, so the route, meeting point and access remain unverified."
   },
   {
     "id": "evt-6d8a84906b27",
@@ -3601,7 +3604,7 @@
     "ends_at_local": "2026-12-10T20:00",
     "timezone": "America/Los_Angeles",
     "source_id": "src-4478c3502622",
-    "checked_on": "2026-11-23",
+    "checked_on": "2026-12-07",
     "status": "published",
     "additional_source_ids": [
       "src-06b3cf759d4a"
@@ -3634,7 +3637,7 @@
     "starts_at_local": "2026-12-12T08:00",
     "timezone": "America/Los_Angeles",
     "source_id": "src-8294323bca2d",
-    "checked_on": "2026-11-23",
+    "checked_on": "2026-12-07",
     "status": "published",
     "additional_source_ids": [
       "src-06b3cf759d4a"
@@ -3704,7 +3707,7 @@
     "starts_at_local": "2026-12-13T08:30",
     "timezone": "America/Los_Angeles",
     "source_id": "src-1cb60290e813",
-    "checked_on": "2026-11-23",
+    "checked_on": "2026-12-07",
     "status": "unconfirmed",
     "needs_review": true,
     "additional_source_ids": [
@@ -3754,21 +3757,21 @@
     "title": "SFH3 Run #2326: Ugly Holiday Sweater Run",
     "starts_at_local": "2026-12-07T18:15",
     "timezone": "America/Los_Angeles",
-    "source_id": "src-5b67c27e3852",
-    "checked_on": "2026-11-23",
+    "source_id": "src-e0d215d8e03e",
+    "checked_on": "2026-12-07",
     "status": "unconfirmed",
     "needs_review": true,
     "additional_source_ids": [
-      "src-e0d215d8e03e",
+      "src-5b67c27e3852",
       "src-713fee82d63c"
     ],
     "location": "Sydney G. Walton Square",
-    "notes": "Wear an ugly holiday sweater. Check where the group gathers within the square.",
+    "notes": "Wear an ugly holiday sweater. Check where the group gathers within the square. The group heads to the Old Ship Saloon afterward.",
     "run_details": {
       "meeting_point": "pending",
       "cost": "$8"
     },
-    "research_notes": "November 23: the organizer’s event page lists December 7 at 6:15 PM, Sydney G. Walton Square, $8, with no gathering spot. November 30: the direct next-runs calendar still gives the same date, time and square. The individual page returned HTTP 406, so the event’s own check date is unchanged."
+    "research_notes": "December 7: the current next-runs page gives 6:15 PM, $8 and Sydney G. Walton Square with a map pin at 37.7974393, -122.3991004. It names Old Ship Saloon for after the run. No gathering point within the square is described. The individual run URL returned HTTP 406."
   },
   {
     "id": "evt-6a6f5266a1e4",
@@ -4051,7 +4054,7 @@
     "ends_at_local": "2026-12-08T17:45",
     "timezone": "America/Los_Angeles",
     "source_id": "src-9d0ca0b8fcc6",
-    "checked_on": "2026-11-29",
+    "checked_on": "2026-12-07",
     "status": "published",
     "needs_review": true,
     "additional_source_ids": [
@@ -4072,7 +4075,7 @@
       "neighborhood": "SoMa",
       "directions_query": "W San Francisco, 181 3rd Street, San Francisco, CA"
     },
-    "research_notes": "November 29: the hotel calendar lists this date and venue. The series detail read November 27 gives 4:45–5:45 PM. The Eventbrite destination inspected November 29 still shows Event ended and Sales ended. The hotel listing and booking link disagree."
+    "research_notes": "December 7: the hotel calendar and series page still give December 8, 4:45–5:45 PM at 181 3rd St. The linked Eventbrite series still reports that the event ended. Confirm with the hotel before going."
   },
   {
     "id": "evt-36c4fa691e80",
@@ -4417,14 +4420,13 @@
     "ends_at_local": "2026-12-07T20:30",
     "timezone": "America/Los_Angeles",
     "source_id": "src-b35abb1216e2",
-    "checked_on": "2026-11-30",
-    "status": "unconfirmed",
-    "needs_review": true,
+    "checked_on": "2026-12-07",
+    "status": "published",
     "additional_source_ids": [
       "src-01eb04eaae3e"
     ],
-    "location": "Meeting point to be announced",
-    "notes": "Starts from a bar in or near the Mission that hasn’t been posted yet, so check Meetup a few days before. You can shorten the route or bring a buddy.",
+    "location": "The Sycamore, 2140 Mission St, San Francisco",
+    "notes": "Meet outside the closed Sycamore. This week’s point-to-point route finishes at The Willows.",
     "run_details": {
       "distances": [
         {
@@ -4435,9 +4437,14 @@
       ],
       "pace": "Moderate",
       "cost": "Free",
-      "meeting_point": "pending"
+      "meeting_point": "listed"
     },
-    "research_notes": "November 30: the signed-out dated Meetup page still lists Monday, December 7, 6:30–8:30 PM PST, with the venue set to TBD. The November 30 venue does not carry over."
+    "research_notes": "December 7: the dated Meetup card and its embedded data agree on 6:30–8:30 PM PST and The Sycamore, 2140 Mission St. The organizer says the venue is closed but that the group gathers there and runs to The Willows. The same card links the route.",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Mission / Dolores",
+      "directions_query": "The Sycamore, 2140 Mission St, San Francisco, CA"
+    }
   },
   {
     "id": "evt-9b096479a402",
@@ -4447,7 +4454,7 @@
     "ends_at_local": "2026-12-13T12:00",
     "timezone": "America/Los_Angeles",
     "source_id": "src-b6af572803e3",
-    "checked_on": "2026-11-23",
+    "checked_on": "2026-12-07",
     "status": "published",
     "additional_source_ids": [
       "src-3fe0efbd0505"
@@ -4482,13 +4489,13 @@
     "ends_at_local": "2026-12-12T11:30",
     "timezone": "America/Los_Angeles",
     "source_id": "src-14c1f018865f",
-    "checked_on": "2026-11-23",
+    "checked_on": "2026-12-07",
     "status": "published",
     "additional_source_ids": [
       "src-befb2504c080"
     ],
-    "location": "Murphy Windmill, San Francisco",
-    "notes": "Stay for coffee and conversation afterward. Pets, friends and family are welcome. Check Meetup or Heylo closer to the date for the café and any change of meeting place.",
+    "location": "Walt Disney Family Museum, 104 Montgomery St, Presidio, San Francisco",
+    "notes": "Stay for coffee and conversation afterward. Pets, friends and family are welcome.",
     "run_details": {
       "distances": [
         {
@@ -4502,10 +4509,10 @@
     },
     "location_info": {
       "area": "sf",
-      "neighborhood": "Ocean Beach / Lake Merced",
-      "directions_query": "Murphy Windmill, San Francisco, CA"
+      "neighborhood": "Marina / Presidio",
+      "directions_query": "Walt Disney Family Museum, 104 Montgomery St, San Francisco, CA 94129"
     },
-    "research_notes": "Fresh public read of the dated Meetup page on November 23: Saturday, December 12, 2026, 9:30–11:30 AM PST at Murphy Windmill. The café is not named and no price is shown. The Heylo listing for this date was not yet published on November 23, so the Black Bird coffee stop from other weeks is not assumed."
+    "research_notes": "December 7: the organizer’s dated Meetup page for December 12 and its group calendar give 9:30–11:30 AM PST at Walt Disney Family Museum, 104 Montgomery St, San Francisco 94129. The November 23 check named Murphy Windmill. No café is named on the current card."
   },
   {
     "id": "evt-e9f74632c766",
@@ -4609,32 +4616,22 @@
     "timezone": "America/Los_Angeles",
     "source_id": "src-a4b9d07f378e",
     "checked_on": "2026-11-23",
-    "status": "published",
+    "status": "unconfirmed",
     "additional_source_ids": [
       "src-1fe8c8e3790f",
-      "src-ff9da52829d4"
+      "src-ff9da52829d4",
+      "src-e40a98e3dc48"
     ],
-    "location": "Golden Gate Park. Exact meeting point shared with approved participants.",
-    "notes": "Meet at 9 AM and set out at 9:10, then coffee.",
+    "location": "Start to be confirmed",
+    "notes": "Check Solo Founders for a current December 12 event link and meeting point.",
     "run_details": {
-      "distances": [
-        {
-          "label": "5K",
-          "min_miles": 3.1,
-          "max_miles": 3.1
-        }
-      ],
-      "pace": "Relaxed and conversational",
-      "cost": "Free",
-      "rsvp": "Request to join on Luma. Both alumni and other builders need approval.",
-      "meeting_point": "after_registration",
-      "participation": "approval_required"
+      "meeting_point": "pending"
     },
     "location_info": {
-      "area": "sf",
-      "neighborhood": "Golden Gate Park / Panhandle"
+      "area": "sf"
     },
-    "research_notes": "The organizer's public Luma event JSON, read November 23, gives 2026-12-12 9–10 AM America/Los_Angeles, with free tickets that require approval and an address limited to guests (sublocality Golden Gate Park). The page text gives the 135th week at Golden Gate Park. The approximate map coordinates in the metadata were not used as a meeting point."
+    "research_notes": "November 23: the event page was read as December 12 at 9 AM in Golden Gate Park. December 7: the same Luma slug now carries November 28 and a past-event description. Fog City still lists December 12 but links to the same mismatched organizer slug. The run is pending a current dated organizer card.",
+    "needs_review": true
   },
   {
     "id": "evt-a3511d0fdafa",
@@ -4644,7 +4641,7 @@
     "ends_at_local": "2026-12-13T11:30",
     "timezone": "America/Los_Angeles",
     "source_id": "src-6630aca9050e",
-    "checked_on": "2026-11-23",
+    "checked_on": "2026-12-07",
     "status": "published",
     "additional_source_ids": [
       "src-1bf609474ac1"
@@ -4913,7 +4910,7 @@
     "ends_at_local": "2026-12-10T18:45",
     "timezone": "America/Los_Angeles",
     "source_id": "src-665830b1fa00",
-    "checked_on": "2026-11-23",
+    "checked_on": "2026-12-07",
     "status": "published",
     "additional_source_ids": [
       "src-2a3280a9a431"
@@ -4953,7 +4950,7 @@
     "research_notes": "November 23 public organizer event page (item 2778440) explicitly gives Tuesday, December 15, 2026, 6:30-8 AM at Kezar Stadium; the public calendar lists it too. A dated listing, not an occurrence inferred from the Tuesday pattern.",
     "timezone": "America/Los_Angeles",
     "source_id": "src-fbcf42c455e9",
-    "checked_on": "2026-11-23",
+    "checked_on": "2026-12-07",
     "additional_source_ids": [
       "src-06b3cf759d4a"
     ]
@@ -4981,7 +4978,7 @@
     "research_notes": "November 23 public organizer event page (item 2778493) explicitly gives Tuesday, December 15, 2026, 6:30-8 PM at Kezar Stadium; the public calendar lists it too. A dated listing, not an occurrence inferred from the Tuesday pattern.",
     "timezone": "America/Los_Angeles",
     "source_id": "src-3a123499e578",
-    "checked_on": "2026-11-23",
+    "checked_on": "2026-12-07",
     "additional_source_ids": [
       "src-06b3cf759d4a"
     ]
@@ -5022,7 +5019,7 @@
     "research_notes": "November 23 public organizer event page (item 2778547) explicitly gives Wednesday, December 16, 2026, 6-7 PM at Sports Basement Presidio (Dairy section back left or Lodge section right of the registers), 5-6 miles at about 8:45-10:00 min/mile with hill regroups plus a no-drop 3-mile option, nonmember online waiver, registration not required. The calendar row says \"Meet at Sports Basement at 6pm\". The page's map link points to Sports Basement Presidio, whose street address matches the club's other Wednesday listings. Not inferred from the Wednesday pattern.",
     "timezone": "America/Los_Angeles",
     "source_id": "src-49af5d6febc0",
-    "checked_on": "2026-11-23",
+    "checked_on": "2026-12-07",
     "additional_source_ids": [
       "src-06b3cf759d4a"
     ]
@@ -5056,7 +5053,7 @@
     "research_notes": "November 23 public organizer event page (item 2778605) explicitly gives Thursday, December 17, 2026, 7-8 PM in front of the Ferry Building, short warm-up then 3-6 miles; member run with nonmember trial after the online waiver; registration not required. Not inferred from the Thursday pattern.",
     "timezone": "America/Los_Angeles",
     "source_id": "src-d57761e44921",
-    "checked_on": "2026-11-23",
+    "checked_on": "2026-12-07",
     "additional_source_ids": [
       "src-06b3cf759d4a"
     ]
@@ -5069,7 +5066,7 @@
     "status": "unconfirmed",
     "needs_review": true,
     "location": "Location not yet announced",
-    "notes": "Coffee or brunch afterward. The calendar time is provisional.",
+    "notes": "Check the club’s member channel to confirm whether the trail outing is going ahead and where to meet.",
     "run_details": {
       "access": "Members only; final start time and location shared by trail email and Slack 1–3 days before the run.",
       "meeting_point": "pending",
@@ -5077,7 +5074,7 @@
       "pace": "All paces and trail experience levels welcome; short, medium and long routes are announced before each run.",
       "rsvp": "Registration not required; members need the trail email list or Slack #trails for final details."
     },
-    "research_notes": "November 23 public organizer page (item 2778657) explicitly dates this outing December 20, 2026, with an 8:30-11 AM calendar window. Final starts usually range from 8:30-9 AM and are announced with the meeting point by member email/Slack 1-3 days ahead. Keep the listed time provisional and the event unconfirmed; not inferred from the Sunday pattern. The same day the club fields subsidized Christmas Relays teams (a race, not recorded as a club run).",
+    "research_notes": "November 23: the individual event page gave December 20, 8:30–11 AM, with final start and venue to be sent to members. December 7: the same URL now serves the public calendar. The calendar still lists Christmas Relays that day. No cancellation for the trail outing was established.",
     "timezone": "America/Los_Angeles",
     "source_id": "src-ee0ec31a56a5",
     "checked_on": "2026-11-23",
@@ -5245,17 +5242,21 @@
     "status": "unconfirmed",
     "needs_review": true,
     "location": "Start location not yet announced",
-    "notes": "Monday evening hash run; $8. The start location has not been posted yet, so check the club's run page before going.",
+    "notes": "Check the club calendar closer to the run for its meeting point.",
     "run_details": {
       "meeting_point": "pending",
-      "cost": "$8"
+      "cost": "$8",
+      "checked_on": "2026-11-23",
+      "sources": [
+        "https://www.sfh3.com/runs/6622"
+      ]
     },
-    "research_notes": "November 23: The organizer run page (runs/6622) lists Run #2327 on Monday, December 14, 2026, 6:15 PM, hare Wine Rack, $8, with no start location (last updated 3 months ago); the runs list shows \"TBD\". Not projected from the weekly pattern.",
+    "research_notes": "December 7: the signed-out calendar still lists #2327 on December 14 at 6:15 PM PST with start TBD. The dated individual page returned HTTP 406. The $8 price comes from the November 23 individual-page check.",
     "timezone": "America/Los_Angeles",
-    "source_id": "src-9ab3e8c7fd53",
-    "checked_on": "2026-11-23",
+    "source_id": "src-e0d215d8e03e",
+    "checked_on": "2026-12-07",
     "additional_source_ids": [
-      "src-e0d215d8e03e"
+      "src-9ab3e8c7fd53"
     ]
   },
   {
@@ -5280,10 +5281,10 @@
       "cost": "Free",
       "meeting_point": "pending"
     },
-    "research_notes": "November 30: the signed-out dated Meetup page still lists Monday, December 14, 6:30–8:30 PM PST, with the venue set to TBD. The November 30 venue does not carry over.",
+    "research_notes": "December 7: the dated Meetup card still gives December 14, 6:30–8:30 PM PST, with venue TBD.",
     "timezone": "America/Los_Angeles",
     "source_id": "src-29e207c67c43",
-    "checked_on": "2026-11-30",
+    "checked_on": "2026-12-07",
     "additional_source_ids": [
       "src-01eb04eaae3e"
     ]
@@ -5318,7 +5319,7 @@
     "research_notes": "The dated Meetup page, read November 23, gives Sunday, December 20, 2026, 10 AM–noon PST with the usual southeast-Panhandle meeting point and 9 AM rain rule. The group About page, read the same day, welcomes all experience levels and gives the Panhandle (Baker & Oak) meeting point.",
     "timezone": "America/Los_Angeles",
     "source_id": "src-0edaffa08f9c",
-    "checked_on": "2026-11-23",
+    "checked_on": "2026-12-07",
     "additional_source_ids": [
       "src-3fe0efbd0505"
     ]
@@ -5330,8 +5331,8 @@
     "starts_at_local": "2026-12-19T09:30",
     "ends_at_local": "2026-12-19T11:30",
     "status": "published",
-    "location": "Murphy Windmill, San Francisco",
-    "notes": "Stay for coffee and conversation afterward. Pets, friends and family are welcome. Check Meetup or Heylo closer to the date for the café and any change of meeting place.",
+    "location": "Walt Disney Family Museum, 104 Montgomery St, Presidio, San Francisco",
+    "notes": "Stay for coffee and conversation afterward. Pets, friends and family are welcome.",
     "run_details": {
       "distances": [
         {
@@ -5345,15 +5346,16 @@
     },
     "location_info": {
       "area": "sf",
-      "neighborhood": "Ocean Beach / Lake Merced",
-      "directions_query": "Murphy Windmill, San Francisco, CA"
+      "neighborhood": "Marina / Presidio",
+      "directions_query": "Walt Disney Family Museum, 104 Montgomery St, San Francisco, CA 94129"
     },
-    "research_notes": "The dated Meetup page, read November 23, gives Saturday, December 19, 2026, 9:30–11:30 AM PST at Murphy Windmill, and the group page lists the same date. No café or price is named, and Heylo had not listed this date on November 23, so the Black Bird coffee stop from other weeks is not assumed.",
+    "research_notes": "December 7: the organizer’s dated Meetup page for December 19 and its group calendar give 9:30–11:30 AM PST at Walt Disney Family Museum, 104 Montgomery St, San Francisco 94129. The November 23 check named Murphy Windmill. No café is named on the current card.",
     "timezone": "America/Los_Angeles",
-    "source_id": "src-aa77d458c495",
-    "checked_on": "2026-11-23",
+    "source_id": "src-fd6659b07084",
+    "checked_on": "2026-12-07",
     "additional_source_ids": [
-      "src-befb2504c080"
+      "src-befb2504c080",
+      "src-aa77d458c495"
     ]
   },
   {
@@ -5386,7 +5388,7 @@
     "research_notes": "The organizer's Luma page and public event JSON, read November 23, give 2026-12-19 9–10 AM America/Los_Angeles, with free tickets that require approval and an address limited to guests (sublocality Marina District). The page text names Crissy Field and the 136th consecutive week, following the 135th-week December 12 run. foundercal mirrors the same date.",
     "timezone": "America/Los_Angeles",
     "source_id": "src-484a383b10f9",
-    "checked_on": "2026-11-23",
+    "checked_on": "2026-12-07",
     "additional_source_ids": [
       "src-1fe8c8e3790f",
       "src-e5beb042fda6"
@@ -5423,7 +5425,7 @@
     "research_notes": "Organizer-hosted Sweatpals recurring series; this occurrence has its own dated booking page, read November 23, 2026, which lists Wed 16 Dec first at 6:00 PM for 90 minutes, free (the year appears only in the URL; the markdown view showed no JSON-LD). The series and host pages read the same day also list Wed 16 Dec. The listing says Oak & Baker; an April 2026 article put the meeting spot at Baker and Fell, the other side of the same Panhandle block. Strava event details need sign-in and were not inspected. Eligibility for women and non-binary runners comes from the club’s public Strava profile.",
     "timezone": "America/Los_Angeles",
     "source_id": "src-02d600a19a1d",
-    "checked_on": "2026-11-23",
+    "checked_on": "2026-12-07",
     "additional_source_ids": [
       "src-d80aa0f9fe18",
       "src-1a5a4c62db70"
@@ -5827,7 +5829,7 @@
     "needs_review": true,
     "location": "San Francisco; exact meeting point to be confirmed",
     "notes": "Run, jog or walk with the community. Confirm the exact meeting point before going.",
-    "research_notes": "Individually dated organizer Pie plan read in Chrome on November 23. Visible date/time DOM datetime establishes the 2026 year and local 6:30 PM start. The plan gives only San Francisco as its location, so this remains unconfirmed. The organizer website’s weekly pattern says 6 PM; retain that discrepancy rather than projecting either time.",
+    "research_notes": "December 7: the signed-out plan rendered in Chromium. It gives Monday, December 7, 6:30–8:30 PM Pacific, a free 1–3 mile walk/run/jog and city-only location. The meeting point remains unresolved.",
     "run_details": {
       "distances": [
         {
@@ -5845,7 +5847,7 @@
       "area": "sf"
     },
     "source_id": "src-02c8c96c518b",
-    "checked_on": "2026-11-23"
+    "checked_on": "2026-12-07"
   },
   {
     "id": "evt-b7154e10461a",
@@ -5908,7 +5910,7 @@
     },
     "timezone": "America/Los_Angeles",
     "source_id": "src-82bffdedc042",
-    "checked_on": "2026-11-23"
+    "checked_on": "2026-12-07"
   },
   {
     "id": "evt-d340641c8a09",
@@ -5929,7 +5931,7 @@
     },
     "timezone": "America/Los_Angeles",
     "source_id": "src-9e566d00d09e",
-    "checked_on": "2026-11-23"
+    "checked_on": "2026-12-07"
   },
   {
     "id": "evt-2476bf57758a",
@@ -5966,7 +5968,7 @@
     },
     "timezone": "America/Los_Angeles",
     "source_id": "src-6fe1a6c34f55",
-    "checked_on": "2026-11-23",
+    "checked_on": "2026-12-07",
     "additional_source_ids": [
       "src-1301000989bf",
       "src-16e11898b69d"
@@ -6075,7 +6077,7 @@
     "ends_at_local": "2026-12-09T20:30",
     "timezone": "America/Los_Angeles",
     "source_id": "src-f76fc56ee885",
-    "checked_on": "2026-11-30"
+    "checked_on": "2026-12-07"
   },
   {
     "id": "evt-52aa8db23a60",
@@ -6084,7 +6086,7 @@
     "starts_at_local": "2026-12-10T18:30",
     "status": "published",
     "location": "Running Wylder, 1354 Castro St, San Francisco",
-    "notes": "Stops for caroling, then a hangout back at the shop. The organizers encourage festive attire.",
+    "notes": "Stops for caroling, then a hangout back at the shop. Festive attire encouraged. Heylo links an optional way for first-timers to connect beforehand.",
     "research_notes": "November 30: the signed-out Heylo card gives the local date, 6:30–8:30 PM and the 5K description. The card and Running Wylder’s shop footer agree on the address. No route posted.",
     "location_info": {
       "area": "sf",
@@ -6105,7 +6107,7 @@
     "ends_at_local": "2026-12-10T20:30",
     "timezone": "America/Los_Angeles",
     "source_id": "src-d2aff2011c40",
-    "checked_on": "2026-11-30",
+    "checked_on": "2026-12-07",
     "additional_source_ids": [
       "src-1b17ec640252"
     ]
@@ -6118,7 +6120,7 @@
     "status": "published",
     "location": "Oracle Park, San Francisco",
     "notes": "The listing calls this a 5K and asks runners to be comfortable with five miles. Check the route before going. Regroup for exercises along the route. Bring lights or reflective gear. Optional hangout after the run.",
-    "research_notes": "November 30: direct Heylo event page confirms the local start and end. The event location field names the bag-drop venue, Underdogs Cantina, and the organizer’s description gives Oracle Park for the warmup and run start. The 5K heading conflicts with the description’s five-mile readiness guidance.",
+    "research_notes": "December 7: the signed-out Heylo card still gives Oracle Park for the warmup at 6:30 PM PST and Underdogs Cantina for the earlier bag drop. Its heading says 5K and the body asks runners to be comfortable with five miles. The route is blank.",
     "location_info": {
       "area": "sf",
       "neighborhood": "Mission Bay",
@@ -6136,7 +6138,7 @@
     "ends_at_local": "2026-12-16T20:30",
     "timezone": "America/Los_Angeles",
     "source_id": "src-d684a4826c60",
-    "checked_on": "2026-11-30"
+    "checked_on": "2026-12-07"
   },
   {
     "id": "evt-714b5709d906",
@@ -6283,26 +6285,35 @@
     "ends_at_local": "2026-12-08T19:00",
     "timezone": "America/Los_Angeles",
     "source_id": "src-0baa18efffda",
-    "checked_on": "2026-11-30"
+    "checked_on": "2026-12-07"
   },
   {
     "id": "evt-7ab343f3059c",
     "club_id": "fat-boys-run-club",
     "title": "Saturday Fat Camp",
     "starts_at_local": "2026-12-12T09:00",
-    "status": "unconfirmed",
-    "location": "Location shared after RSVP on Heylo",
-    "notes": "Weekly track workout.",
-    "research_notes": "November 30: the direct signed-out Heylo card confirms the date and local time. The venue is only visible to confirmed attendees. The Strava series shows December 5, so it cannot supply the December 12 venue.",
-    "needs_review": true,
+    "status": "published",
+    "location": "Kezar Stadium, San Francisco",
+    "notes": "The workout starts with a one-mile warmup, followed by about three miles of track work.",
+    "research_notes": "December 7: Heylo’s December 12 card names the track workout and gives 9–10 AM PST. The organizer’s public Strava card now matches December 12 at 9 AM and supplies Kezar Stadium, the beginner label and workout description.",
     "run_details": {
+      "pace": "All paces welcome",
+      "beginner_friendly": true,
       "rsvp": "RSVP on Heylo",
-      "meeting_point": "after_registration"
+      "meeting_point": "listed"
     },
     "ends_at_local": "2026-12-12T10:00",
     "timezone": "America/Los_Angeles",
     "source_id": "src-bb5bb6fb358b",
-    "checked_on": "2026-11-30"
+    "checked_on": "2026-12-07",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Golden Gate Park / Panhandle",
+      "directions_query": "Kezar Stadium, San Francisco"
+    },
+    "additional_source_ids": [
+      "src-f806d550cc19"
+    ]
   },
   {
     "id": "evt-14bc8eb3c7ac",
@@ -6331,7 +6342,7 @@
     "ends_at_local": "2026-12-13T10:30",
     "timezone": "America/Los_Angeles",
     "source_id": "src-562ef2193c69",
-    "checked_on": "2026-11-30"
+    "checked_on": "2026-12-07"
   },
   {
     "id": "evt-72ca411ec7f8",
@@ -6361,21 +6372,21 @@
     "title": "SF Fun Run",
     "starts_at_local": "2026-12-09T19:00",
     "status": "unconfirmed",
-    "location": "Meeting point to be announced",
-    "notes": "Check the private Meetup group for the start.",
-    "research_notes": "November 30: the signed-out Meetup card shows 09 December, 7–9 PM PST. The public title says location TBD and Meetup gates member details.",
+    "location": "Lost Marbles, San Francisco",
+    "notes": "Check the private Meetup group for the exact meeting point.",
+    "research_notes": "December 7: the signed-out Meetup title names Lost Marbles and the date is still December 9, 7–9 PM PST. The structured address gives the city only. The member-only description and gathering point could not be checked.",
     "needs_review": true,
     "location_info": {
       "area": "sf"
     },
     "run_details": {
-      "meeting_point": "pending",
+      "meeting_point": "members_only",
       "participation": "members_only"
     },
     "ends_at_local": "2026-12-09T21:00",
     "timezone": "America/Los_Angeles",
     "source_id": "src-940ba7ed8970",
-    "checked_on": "2026-11-30"
+    "checked_on": "2026-12-07"
   },
   {
     "id": "evt-77457f400ca3",
@@ -6397,7 +6408,7 @@
     "ends_at_local": "2026-12-16T21:00",
     "timezone": "America/Los_Angeles",
     "source_id": "src-dacf96bd13b4",
-    "checked_on": "2026-11-30"
+    "checked_on": "2026-12-07"
   },
   {
     "id": "evt-a05619de225c",
@@ -6456,5 +6467,489 @@
     "timezone": "America/Los_Angeles",
     "source_id": "src-145211fc33ec",
     "checked_on": "2026-11-30"
+  },
+  {
+    "id": "evt-521bcf5158d9",
+    "club_id": "sf-mission-fun-runs",
+    "title": "Friday morning pastry run",
+    "starts_at_local": "2026-12-18T07:30",
+    "status": "unconfirmed",
+    "location": "Meeting point to be announced",
+    "notes": "Stay for pastries and coffee afterward. Check Meetup for the meeting point.",
+    "research_notes": "December 7: the signed-out dated card gives 7:30–8:30 AM PST and a 5K. It gives only San Francisco and says the route and meeting place will be posted closer to the run.",
+    "needs_review": true,
+    "location_info": {
+      "area": "sf"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "5K",
+          "min_miles": 3.1,
+          "max_miles": 3.1
+        }
+      ],
+      "meeting_point": "pending"
+    },
+    "ends_at_local": "2026-12-18T08:30",
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-f727cce71830",
+    "checked_on": "2026-12-07"
+  },
+  {
+    "id": "evt-6e2785a5c4b9",
+    "club_id": "island-run-club",
+    "title": "Island Run Club",
+    "starts_at_local": "2026-12-10T18:19",
+    "status": "published",
+    "location": "Treasure Island Ferry Landing, 2 Avenue of the Palms, San Francisco",
+    "notes": "Routes usually stay on the island and sometimes take the ferry to the Embarcadero. Check the route before going.",
+    "research_notes": "December 7: the public host detail page gives December 10, 2026, 6:19 PM at the Treasure Island ferry landing. The visible time controls over the midnight date marker in the page metadata. The host gives the ferry landing address as 2 Avenue of the Palms.",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Treasure Island",
+      "directions_query": "Treasure Island Ferry Landing, 2 Avenue of the Palms, San Francisco"
+    },
+    "run_details": {
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-623ad8410491",
+    "checked_on": "2026-12-07"
+  },
+  {
+    "id": "evt-3bd2289cfd46",
+    "club_id": "island-run-club",
+    "title": "Island Run Club",
+    "starts_at_local": "2026-12-17T18:19",
+    "status": "published",
+    "location": "Treasure Island Ferry Landing, 2 Avenue of the Palms, San Francisco",
+    "notes": "Routes usually stay on the island and sometimes take the ferry to the Embarcadero. Check the route before going.",
+    "research_notes": "December 7: the public host detail page gives December 17, 2026, 6:19 PM at the Treasure Island ferry landing. The visible time controls over the midnight date marker in the page metadata. The host gives the ferry landing address as 2 Avenue of the Palms.",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Treasure Island",
+      "directions_query": "Treasure Island Ferry Landing, 2 Avenue of the Palms, San Francisco"
+    },
+    "run_details": {
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-ac16242bf789",
+    "checked_on": "2026-12-07"
+  },
+  {
+    "id": "evt-46af95668a7c",
+    "club_id": "marina-run-club",
+    "title": "Saturdays are for MRC",
+    "starts_at_local": "2026-12-12T08:00",
+    "status": "published",
+    "location": "500 Marina Blvd, San Francisco",
+    "notes": "",
+    "research_notes": "December 7: the organizer calendar links the December 12 card; the public Luma description and embedded date confirm the venue, 8–11 AM PST and the distance options.",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Marina / Presidio",
+      "directions_query": "500 Marina Blvd, San Francisco"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "3 miles",
+          "min_miles": 3,
+          "max_miles": 3
+        },
+        {
+          "label": "6 miles",
+          "min_miles": 6,
+          "max_miles": 6
+        },
+        {
+          "label": "10 miles",
+          "min_miles": 10,
+          "max_miles": 10
+        }
+      ],
+      "pace": "All paces welcome",
+      "rsvp": "Register on Luma",
+      "meeting_point": "listed"
+    },
+    "ends_at_local": "2026-12-12T11:00",
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-bf51d0a4c2e9",
+    "checked_on": "2026-12-07"
+  },
+  {
+    "id": "evt-6d1c44fddf58",
+    "club_id": "marina-run-club",
+    "title": "Saturdays are for MRC",
+    "starts_at_local": "2026-12-19T08:00",
+    "status": "published",
+    "location": "500 Marina Blvd, San Francisco",
+    "notes": "",
+    "research_notes": "December 7: the organizer calendar links the December 19 card; the public Luma description and embedded date confirm the venue, 8–11 AM PST and the distance options.",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Marina / Presidio",
+      "directions_query": "500 Marina Blvd, San Francisco"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "3 miles",
+          "min_miles": 3,
+          "max_miles": 3
+        },
+        {
+          "label": "6 miles",
+          "min_miles": 6,
+          "max_miles": 6
+        },
+        {
+          "label": "10 miles",
+          "min_miles": 10,
+          "max_miles": 10
+        }
+      ],
+      "pace": "All paces welcome",
+      "rsvp": "Register on Luma",
+      "meeting_point": "listed"
+    },
+    "ends_at_local": "2026-12-19T11:00",
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-18e05bf076cb",
+    "checked_on": "2026-12-07"
+  },
+  {
+    "id": "evt-4e31dca9b9ae",
+    "club_id": "pac-run-club",
+    "title": "Pac AM",
+    "starts_at_local": "2026-12-08T07:00",
+    "status": "published",
+    "location": "2101 Washington St, San Francisco",
+    "notes": "",
+    "research_notes": "December 7: the public organizer Strava card and embedded data show December 08 as the next occurrence at 7 AM, 2101 Washington Street.",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Pacific Heights",
+      "directions_query": "2101 Washington St, San Francisco"
+    },
+    "run_details": {
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-a739c48d00bd",
+    "checked_on": "2026-12-07"
+  },
+  {
+    "id": "evt-a5e13d6daebd",
+    "club_id": "pac-run-club",
+    "title": "Pac PM",
+    "starts_at_local": "2026-12-09T18:00",
+    "status": "published",
+    "location": "2101 Washington St, San Francisco",
+    "notes": "Happy hour after the run.",
+    "research_notes": "December 7: the public organizer Strava card and embedded data show December 09 as the next occurrence at 6 PM, 2101 Washington Street.",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Pacific Heights",
+      "directions_query": "2101 Washington St, San Francisco"
+    },
+    "run_details": {
+      "meeting_point": "listed",
+      "distances": [
+        {
+          "label": "5K",
+          "min_miles": 3.1,
+          "max_miles": 3.1
+        }
+      ]
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-6bd9b2421d9e",
+    "checked_on": "2026-12-07"
+  },
+  {
+    "id": "evt-222455cc0168",
+    "club_id": "pac-run-club",
+    "title": "Pac AM",
+    "starts_at_local": "2026-12-11T07:00",
+    "status": "published",
+    "location": "2101 Washington St, San Francisco",
+    "notes": "",
+    "research_notes": "December 7: the public organizer Strava card and embedded data show December 11 as the next occurrence at 7 AM, 2101 Washington Street.",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Pacific Heights",
+      "directions_query": "2101 Washington St, San Francisco"
+    },
+    "run_details": {
+      "meeting_point": "listed",
+      "distances": [
+        {
+          "label": "5K",
+          "min_miles": 3.1,
+          "max_miles": 3.1
+        }
+      ]
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-29da184908d7",
+    "checked_on": "2026-12-07"
+  },
+  {
+    "id": "evt-188ee5c4d64a",
+    "club_id": "noe-valley-run-club",
+    "title": "Early run",
+    "starts_at_local": "2026-12-11T06:45",
+    "status": "published",
+    "location": "26th St & Sanchez St, San Francisco",
+    "notes": "Out and back to Glen Park, then join the 7:30 AM group. This route is hillier than the later loop.",
+    "research_notes": "December 7: Strava header and embedded data show this next occurrence at 26th and Sanchez. Description gives Glen Park out-and-back via Sanchez and Chenery.",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Noe Valley",
+      "directions_query": "26th St & Sanchez St, San Francisco"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "4 miles",
+          "min_miles": 4,
+          "max_miles": 4
+        }
+      ],
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-0839d93b584f",
+    "checked_on": "2026-12-07"
+  },
+  {
+    "id": "evt-333157bf9c14",
+    "club_id": "noe-valley-run-club",
+    "title": "NVRC Fridays",
+    "starts_at_local": "2026-12-11T07:30",
+    "status": "published",
+    "location": "26th St & Sanchez St, San Francisco",
+    "notes": "Optional coffee after the run.",
+    "research_notes": "December 7: a separate public Strava card shows December 11 at 7:30 AM. The description gives a social loop and coffee afterward.",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Noe Valley",
+      "directions_query": "26th St & Sanchez St, San Francisco"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "About 2.75 miles",
+          "min_miles": 2.75,
+          "max_miles": 2.75
+        }
+      ],
+      "pace": "Social",
+      "beginner_friendly": true,
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-145211fc33ec",
+    "checked_on": "2026-12-07"
+  },
+  {
+    "id": "evt-00bbb1852de1",
+    "club_id": "track-feels",
+    "title": "Sunday 10K",
+    "starts_at_local": "2026-12-13T08:00",
+    "status": "published",
+    "location": "McLaren Lodge, 501 Stanyan St, San Francisco",
+    "notes": "Out and back toward Ocean Beach.",
+    "research_notes": "December 7: the signed-out Strava header and embedded data show December 13 as the next occurrence. The public description identifies McLaren Lodge and a 10K out and back.",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Golden Gate Park / Panhandle",
+      "directions_query": "McLaren Lodge, 501 Stanyan St, San Francisco"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "10K",
+          "min_miles": 6.2,
+          "max_miles": 6.2
+        }
+      ],
+      "pace": "All paces welcome",
+      "beginner_friendly": true,
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-b571f5ecb3ec",
+    "checked_on": "2026-12-07"
+  },
+  {
+    "id": "evt-bd04ce70f151",
+    "club_id": "fat-boys-run-club",
+    "title": "Tuesday Rizz Club",
+    "starts_at_local": "2026-12-15T18:00",
+    "status": "published",
+    "location": "Haight St & Stanyan St, San Francisco",
+    "notes": "",
+    "research_notes": "December 7: the public dated Heylo card gives the local time, the Haight and Stanyan corner and all three distance options.",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Golden Gate Park / Panhandle",
+      "directions_query": "Haight St & Stanyan St, San Francisco"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "4-mile run",
+          "min_miles": 4,
+          "max_miles": 4
+        },
+        {
+          "label": "6-mile run",
+          "min_miles": 6,
+          "max_miles": 6
+        },
+        {
+          "label": "2-mile walk",
+          "min_miles": 2,
+          "max_miles": 2
+        }
+      ],
+      "rsvp": "RSVP on Heylo",
+      "meeting_point": "listed",
+      "participation": "open"
+    },
+    "ends_at_local": "2026-12-15T19:00",
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-d1fa1827958c",
+    "checked_on": "2026-12-07"
+  },
+  {
+    "id": "evt-c9015dd8c483",
+    "club_id": "fat-boys-run-club",
+    "title": "Saturday Fat Camp",
+    "starts_at_local": "2026-12-19T09:00",
+    "status": "unconfirmed",
+    "location": "Location shared after RSVP on Heylo",
+    "notes": "Weekly track workout.",
+    "research_notes": "December 7: the dated Heylo card confirms December 19, 9–10 AM PST, and withholds the track location. The rolling Strava listing still shows December 12.",
+    "needs_review": true,
+    "run_details": {
+      "rsvp": "RSVP on Heylo",
+      "meeting_point": "after_registration"
+    },
+    "ends_at_local": "2026-12-19T10:00",
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-4ce522d30eb0",
+    "checked_on": "2026-12-07"
+  },
+  {
+    "id": "evt-f4ff38e6b866",
+    "club_id": "fat-boys-run-club",
+    "title": "Sunday Long Run",
+    "starts_at_local": "2026-12-20T09:00",
+    "status": "published",
+    "location": "Haight St & Stanyan St, San Francisco",
+    "notes": "",
+    "research_notes": "December 7: the dated Heylo card gives 9–10:30 AM PST and a 7–10 mile run from the corner of Haight and Stanyan.",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Golden Gate Park / Panhandle",
+      "directions_query": "Haight St & Stanyan St, San Francisco"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "7–10 miles",
+          "min_miles": 7,
+          "max_miles": 10
+        }
+      ],
+      "meeting_point": "listed"
+    },
+    "ends_at_local": "2026-12-20T10:30",
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-9c8c0cf0eccf",
+    "checked_on": "2026-12-07"
+  },
+  {
+    "id": "evt-1a929b0b9f1b",
+    "club_id": "san-francisco-hash-house-harriers",
+    "title": "SFH3 Run #2328",
+    "starts_at_local": "2026-12-21T18:15",
+    "status": "unconfirmed",
+    "location": "Start location not yet announced",
+    "notes": "Check the organizer calendar before going.",
+    "research_notes": "December 7: the signed-out organizer runs list gives #2328 on December 21 at 6:15 PM, with start TBD. Its individual page returned HTTP 406.",
+    "needs_review": true,
+    "run_details": {
+      "meeting_point": "pending"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-e0d215d8e03e",
+    "checked_on": "2026-12-07",
+    "additional_source_ids": [
+      "src-62379fedbf66"
+    ]
+  },
+  {
+    "id": "evt-f5d7677a6fec",
+    "club_id": "nth-degree-athletic-club",
+    "title": "Thursday Night Crawlers",
+    "starts_at_local": "2026-12-17T17:45",
+    "status": "published",
+    "location": "Conservatory of Flowers, John F Kennedy Drive, San Francisco",
+    "notes": "",
+    "research_notes": "December 7: the separate public Heylo card gives December 17, 5:45–6:45 PM PST and Conservatory of Flowers. The short organizer description gives no route or distance.",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Golden Gate Park / Panhandle",
+      "directions_query": "Conservatory of Flowers, San Francisco"
+    },
+    "run_details": {
+      "meeting_point": "listed"
+    },
+    "ends_at_local": "2026-12-17T18:45",
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-a1b223c9f13b",
+    "checked_on": "2026-12-07"
+  },
+  {
+    "id": "evt-a273d1ffc6f4",
+    "club_id": "run365",
+    "title": "RUN365 San Francisco Training & Club Run",
+    "starts_at_local": "2026-12-19T08:30",
+    "status": "published",
+    "location": "North side of Ferry Building, San Francisco",
+    "notes": "Coach briefing at 8:30 and warmup at 8:40 before the 8:45 departure. Optional farmers market afterward.",
+    "research_notes": "December 7: the individual Heylo page gives December 19, 8:30–10 AM PST. Its description provides the north-side meeting point, run departure and options.",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Embarcadero",
+      "directions_query": "North side of Ferry Building, San Francisco"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "3 miles",
+          "min_miles": 3,
+          "max_miles": 3
+        },
+        {
+          "label": "5 miles",
+          "min_miles": 5,
+          "max_miles": 5
+        }
+      ],
+      "pace": "All paces; start together and regroup as needed",
+      "access": "New runners, family and friends welcome. No bag check.",
+      "meeting_point": "listed"
+    },
+    "ends_at_local": "2026-12-19T10:00",
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-5f76f5cb514b",
+    "checked_on": "2026-12-07"
   }
 ]
