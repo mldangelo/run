@@ -34,7 +34,7 @@
     "@axe-core/playwright": "4.14.1",
     "@biomejs/biome": "2.6.10",
     "@playwright/test": "1.65.1",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "parse5": "8.1.1",
     "sharp": "0.35.5",
     "sirv-cli": "3.0.1",
