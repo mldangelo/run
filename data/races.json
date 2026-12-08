@@ -1449,6 +1449,45 @@
     }
   },
   {
+    "id": "the-27th-mile-2026",
+    "title": "The 27th Mile",
+    "date": "2026-12-07",
+    "end_date": null,
+    "city": "San Francisco",
+    "area": "sf",
+    "location": "Pier 70, 1070 Maryland St, San Francisco",
+    "distances": [
+      {
+        "name": "Short-loop relay",
+        "category": "other",
+        "start_time": "18:00",
+        "location": null
+      }
+    ],
+    "source_url": "https://www.movemint.cc/events/yNDSyvs",
+    "additional_sources": [
+      "https://www.heylo.com/event/-P7f0JL9cOHp4g0YkJ-a"
+    ],
+    "checked_on": "2026-12-07",
+    "status": "scheduled",
+    "needs_review": false,
+    "notes": "Teams of up to four run a loop of roughly a quarter mile. Solo entrants can be matched with a team. Check the event page for the team composition rules.",
+    "research_notes": "December 7: the public Movemint event rendered in Chromium shows the Running Wylder and R.A.D. relay on December 7 at 6 PM Pacific and gives the address at Pier 70. The organizer FAQ says registration is open, with $44.42 shown for the relay category. The Nth Degree Heylo post independently dates its gathering to the same evening at Pier 70.",
+    "format": "relay",
+    "club_ids": [
+      "running-wylder"
+    ],
+    "registration": {
+      "status": "open",
+      "source_url": "https://www.movemint.cc/events/yNDSyvs",
+      "checked_on": "2026-12-07",
+      "review_due": "2026-12-07",
+      "access_method": "web",
+      "notes": "Relay entry is $44.42 including the fee. Check the event page for availability before going.",
+      "evidence_notes": "December 7: Movemint’s public page says registration is open and lists the relay entry at $44.42. No closing time was posted in the inspected details."
+    }
+  },
+  {
     "id": "hark-the-herald-2026",
     "title": "Hark the Herald Half Marathon & 10K",
     "date": "2026-12-12",
@@ -1871,9 +1910,9 @@
     "additional_sources": [
       "https://dserunners.com/race-schedule/cat_ids~13/"
     ],
-    "checked_on": "2026-11-23",
+    "checked_on": "2026-12-07",
     "notes": "Teams of four, one 4.5-mile leg each, on Sunday, December 20 at 9 AM. The start, finish and every exchange are at the Sunset Circle parking lot at Lake Merced, which is closed to parking. Some club calendars list earlier meet-up times. Entry is $160 per adult team or $80 per youth team; registration may fill, so check the organizer’s registration page.",
-    "research_notes": "On November 23 two web reads of the organizer’s Christmas Relays page confirm Sunday, December 20, 2026, ‘When: 9:00 a.m.’ (the only time on the page; no check-in time is given), with the start, finish and every exchange at the Sunset Circle parking lot at Lake Merced, which is closed to parking; teams of four each run one 4.5-mile leg (4.464 miles for PAUSATF scoring); $160 adult and $80 youth teams. DSE’s calendar, which earlier listed December 13, now lists December 20 as ‘No DSE Run – Opportunity to enter West Valley Track Club Christmas Relays’. SFRRC’s public calendar (November 22 cached copy) lists ‘Christmas Relays, Lake Merced Parking Lot, Sun, Dec 20, 2026 at 8:00 AM’ with ‘Join your SFRRC teammates for West Valley’s annual Christmas Relays event’, and a November Project Heylo event lists 8:00–11:00 AM; these are club meet-up listings, not organizer start times, and the Lake Merced lot is consistent with Sunset Circle. Because the organizer states 9:00 a.m. and no other organizer source disagrees, the flag is cleared. A Midnight Runners Heylo post says the race sold out by November 19 last year. The Haku registration page redirected in a loop through its queue on November 23 and could not be read, so registration is unverified since November 9.",
+    "research_notes": "On November 23 two web reads of the organizer’s Christmas Relays page confirm Sunday, December 20, 2026, ‘When: 9:00 a.m.’ (the only time on the page; no check-in time is given), with the start, finish and every exchange at the Sunset Circle parking lot at Lake Merced, which is closed to parking; teams of four each run one 4.5-mile leg (4.464 miles for PAUSATF scoring); $160 adult and $80 youth teams. DSE’s calendar, which earlier listed December 13, now lists December 20 as ‘No DSE Run – Opportunity to enter West Valley Track Club Christmas Relays’. SFRRC’s public calendar (November 22 cached copy) lists ‘Christmas Relays, Lake Merced Parking Lot, Sun, Dec 20, 2026 at 8:00 AM’ with ‘Join your SFRRC teammates for West Valley’s annual Christmas Relays event’, and a November Project Heylo event lists 8:00–11:00 AM; these are club meet-up listings, not organizer start times, and the Lake Merced lot is consistent with Sunset Circle. Because the organizer states 9:00 a.m. and no other organizer source disagrees, the flag is cleared. A Midnight Runners Heylo post says the race sold out by November 19 last year. The Haku registration page redirected in a loop through its queue on November 23 and could not be read, so registration is unverified since November 9. December 7: reopened the current organizer page, which still gives December 20 at 9 AM and the same Sunset Circle start, exchanges and parking restriction. The Haku registration flow was not rechecked.",
     "status": "scheduled",
     "needs_review": false,
     "registration": {
