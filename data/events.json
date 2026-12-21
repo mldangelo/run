@@ -5980,13 +5980,13 @@
     "title": "Christmas Run",
     "starts_at_local": "2026-12-25T10:00",
     "status": "published",
-    "location": "In front of McLaren Lodge, Golden Gate Park",
+    "location": "In front of McLaren Lodge, 501 Stanyan St, San Francisco",
     "notes": "A run through Golden Gate Park, then a casual post-run hang. No sign-up or cost is listed. There’s no Thursday evening run on Christmas Eve.",
-    "research_notes": "The club's Christmas Run page loads its content from the public GitHub module christmas-run-2026.html, read directly on November 23: Friday, December 25, 2026, 10 AM in front of McLaren Lodge, 3- or 5-mile options, post-run hang. The signed-out club calendar shows no December events.",
+    "research_notes": "The club's Christmas Run page loads its content from the public GitHub module christmas-run-2026.html, read directly on November 23: Friday, December 25, 2026, 10 AM in front of McLaren Lodge, 3- or 5-mile options, post-run hang. The signed-out club calendar shows no December events. December 21: The club's published HTML module still gives Friday, December 25 at 10 AM, in front of McLaren Lodge at 501 Stanyan Street, 3 or 5 miles, all paces, and no Thursday evening run on December 24.",
     "location_info": {
       "area": "sf",
       "neighborhood": "Golden Gate Park / Panhandle",
-      "directions_query": "In front of McLaren Lodge, Golden Gate Park"
+      "directions_query": "McLaren Lodge, 501 Stanyan St, San Francisco"
     },
     "run_details": {
       "distances": [
@@ -6006,7 +6006,7 @@
     },
     "timezone": "America/Los_Angeles",
     "source_id": "src-6b353bf303e4",
-    "checked_on": "2026-11-23",
+    "checked_on": "2026-12-21",
     "additional_source_ids": [
       "src-fe8235145e94"
     ]
@@ -6471,15 +6471,15 @@
   {
     "id": "evt-521bcf5158d9",
     "club_id": "sf-mission-fun-runs",
-    "title": "Friday morning pastry run",
+    "title": "Friday morning pastry run at Linea",
     "starts_at_local": "2026-12-18T07:30",
-    "status": "unconfirmed",
-    "location": "Meeting point to be announced",
-    "notes": "Stay for pastries and coffee afterward. Check Meetup for the meeting point.",
-    "research_notes": "December 7: the signed-out dated card gives 7:30–8:30 AM PST and a 5K. It gives only San Francisco and says the route and meeting place will be posted closer to the run.",
-    "needs_review": true,
+    "status": "published",
+    "location": "Linea Caffe, 3690 18th St, San Francisco",
+    "notes": "Stay for pastries and coffee afterward.",
+    "research_notes": "December 7: the signed-out dated card gives 7:30–8:30 AM PST and a 5K. It gives only San Francisco and says the route and meeting place will be posted closer to the run. A subsequent public organizer read named Linea Caffe at 3690 18th Street.",
     "location_info": {
-      "area": "sf"
+      "area": "sf",
+      "directions_query": "Linea Caffe, 3690 18th St, San Francisco"
     },
     "run_details": {
       "distances": [
@@ -6489,12 +6489,12 @@
           "max_miles": 3.1
         }
       ],
-      "meeting_point": "pending"
+      "meeting_point": "listed"
     },
     "ends_at_local": "2026-12-18T08:30",
     "timezone": "America/Los_Angeles",
     "source_id": "src-f727cce71830",
-    "checked_on": "2026-12-07"
+    "checked_on": "2026-12-17"
   },
   {
     "id": "evt-6e2785a5c4b9",
@@ -6879,20 +6879,24 @@
     "club_id": "san-francisco-hash-house-harriers",
     "title": "SFH3 Run #2328",
     "starts_at_local": "2026-12-21T18:15",
-    "status": "unconfirmed",
-    "location": "Start location not yet announced",
-    "notes": "Check the organizer calendar before going.",
-    "research_notes": "December 7: the signed-out organizer runs list gives #2328 on December 21 at 6:15 PM, with start TBD. Its individual page returned HTTP 406.",
-    "needs_review": true,
+    "status": "published",
+    "location": "Aquatic Park at the north end of Van Ness Avenue, San Francisco",
+    "notes": "Meet at the end of Van Ness Avenue.",
+    "research_notes": "December 7: the signed-out organizer runs list gives #2328 on December 21 at 6:15 PM, with start TBD. Its individual page returned HTTP 406. December 21: Read the public organizer list and found the 6:15 PM start at Aquatic Park, end of Van Ness. The individual detail page still returned HTTP 406.",
     "run_details": {
-      "meeting_point": "pending"
+      "meeting_point": "listed"
     },
     "timezone": "America/Los_Angeles",
     "source_id": "src-e0d215d8e03e",
-    "checked_on": "2026-12-07",
+    "checked_on": "2026-12-21",
     "additional_source_ids": [
       "src-62379fedbf66"
-    ]
+    ],
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Fisherman's Wharf / Aquatic Park",
+      "directions_query": "Van Ness Avenue at Aquatic Park, San Francisco"
+    }
   },
   {
     "id": "evt-f5d7677a6fec",
@@ -6951,5 +6955,925 @@
     "timezone": "America/Los_Angeles",
     "source_id": "src-5f76f5cb514b",
     "checked_on": "2026-12-07"
+  },
+  {
+    "id": "evt-cdcfac76b061",
+    "club_id": "w-run-club",
+    "title": "W Run Club",
+    "starts_at_local": "2026-12-22T16:45",
+    "status": "published",
+    "location": "W San Francisco, 181 3rd St, San Francisco",
+    "notes": "The route heads toward the Ferry Building. Confirm the December 22 reservation before attending.",
+    "ends_at_local": "2026-12-22T17:45",
+    "research_notes": "Both Marriott pages showed the dated December 22 row. The event detail page gives the standard time for the Tuesday series rather than a time on the individual calendar row.",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "SoMa",
+      "directions_query": "W San Francisco, 181 3rd Street, San Francisco"
+    },
+    "run_details": {
+      "pace": "All paces welcome",
+      "cost": "Free",
+      "rsvp": "Use the host's Reserve button and select the December 22 run.",
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-bc1fe0ea0ecf",
+    "checked_on": "2026-12-21",
+    "additional_source_ids": [
+      "src-9d0ca0b8fcc6"
+    ]
+  },
+  {
+    "id": "evt-16ac445a2f95",
+    "club_id": "midnight-runners-san-francisco",
+    "title": "Tour de Trees",
+    "starts_at_local": "2026-12-28T18:30",
+    "status": "published",
+    "location": "Back of Pier 39, San Francisco",
+    "notes": "Point-to-point route past holiday displays, finishing at Chase Center with a hang at Splash. Plan your trip back to the start.",
+    "ends_at_local": "2026-12-28T21:30",
+    "research_notes": "The group index rendered 2:30 AM December 29 in UTC. The individual card gives 6:30 PM December 28 PST and the back of Pier 39.",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Fisherman's Wharf / Aquatic Park",
+      "directions_query": "Pier 39, San Francisco"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "6 miles",
+          "min_miles": 6,
+          "max_miles": 6
+        }
+      ],
+      "pace": "Community pace. All are welcome.",
+      "rsvp": "See Heylo for RSVP and group details.",
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-6dc523a9f129",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "evt-97ddff1d0b25",
+    "club_id": "midnight-runners-san-francisco",
+    "title": "8K Bootcamp Run with Music",
+    "starts_at_local": "2026-12-30T18:30",
+    "status": "published",
+    "location": "Oracle Park, San Francisco",
+    "notes": "Drop bags at Underdogs Cantina by 6:25 PM and meet at Oracle Park for the 6:30 PM warmup. Expect workout stops and music.",
+    "ends_at_local": "2026-12-30T20:30",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "SoMa",
+      "directions_query": "Oracle Park, San Francisco"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "8K",
+          "min_miles": 4.97,
+          "max_miles": 4.97
+        }
+      ],
+      "rsvp": "See the event card for RSVP and last-minute updates.",
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-f6958554afdb",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "evt-7656c797576f",
+    "club_id": "pitch-and-run-san-francisco",
+    "title": "Pitch & Run San Francisco",
+    "starts_at_local": "2026-12-23T18:30",
+    "status": "published",
+    "location": "Willie Mays Plaza at Oracle Park, San Francisco",
+    "notes": "Bag drop at Underdogs Cantina at 6:20 PM. The run uses one-mile sets with intervals. Food and drinks afterward are available for purchase.",
+    "ends_at_local": "2026-12-23T20:30",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "SoMa",
+      "directions_query": "Willie Mays Gate, Oracle Park, San Francisco"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "5 miles",
+          "min_miles": 5,
+          "max_miles": 5
+        }
+      ],
+      "rsvp": "Join the Luma waitlist for a spot.",
+      "participation": "approval_required",
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-0c32754e2ac1",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "evt-95d7e3bbbde4",
+    "club_id": "pitch-and-run-san-francisco",
+    "title": "Pitch & Run San Francisco",
+    "starts_at_local": "2026-12-30T18:30",
+    "status": "published",
+    "location": "Willie Mays Plaza at Oracle Park, San Francisco",
+    "notes": "Check the organizer's current plan for the route and bag drop.",
+    "ends_at_local": "2026-12-30T20:30",
+    "needs_review": true,
+    "research_notes": "The December 23 card explicitly links this card for December 30. The organizer calendar and this card's embedded date and public venue agree. The reused description refers to December 2 and 9, so it does not establish December 30's route or bag drop.",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "SoMa",
+      "directions_query": "Willie Mays Gate, Oracle Park, San Francisco"
+    },
+    "run_details": {
+      "rsvp": "Request to join on Luma. Host approval required.",
+      "participation": "approval_required",
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-078e570801fe",
+    "checked_on": "2026-12-21",
+    "additional_source_ids": [
+      "src-0c32754e2ac1"
+    ]
+  },
+  {
+    "id": "evt-235b67408b33",
+    "club_id": "builders-who-run-sf",
+    "title": "Builders Who Run SF 5K",
+    "starts_at_local": "2026-12-26T09:00",
+    "status": "published",
+    "location": "Crissy Field, San Francisco. Exact meeting point shared with approved participants.",
+    "notes": "The run leaves at 9:10 AM. The group goes for coffee afterward.",
+    "ends_at_local": "2026-12-26T10:00",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Marina / Presidio"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "5K",
+          "min_miles": 3.1,
+          "max_miles": 3.1
+        }
+      ],
+      "pace": "Relaxed and conversational",
+      "rsvp": "Request to join on Luma.",
+      "participation": "approval_required",
+      "meeting_point": "after_registration"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-6ee0215631c4",
+    "checked_on": "2026-12-21",
+    "additional_source_ids": [
+      "src-1fe8c8e3790f"
+    ]
+  },
+  {
+    "id": "evt-e90549f8c4ee",
+    "club_id": "builders-who-run-sf",
+    "title": "Builders Who Run SF 5K",
+    "starts_at_local": "2027-01-02T09:00",
+    "status": "published",
+    "location": "Golden Gate Park, San Francisco. Exact meeting point shared with approved participants.",
+    "notes": "The run leaves at 9:10 AM. The group goes for coffee afterward.",
+    "ends_at_local": "2027-01-02T10:00",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Golden Gate Park / Panhandle"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "5K",
+          "min_miles": 3.1,
+          "max_miles": 3.1
+        }
+      ],
+      "pace": "Relaxed and conversational",
+      "rsvp": "Request to join on Luma.",
+      "participation": "approval_required",
+      "meeting_point": "after_registration"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-554f43f00e79",
+    "checked_on": "2026-12-21",
+    "additional_source_ids": [
+      "src-1fe8c8e3790f"
+    ]
+  },
+  {
+    "id": "evt-851e71d951fe",
+    "club_id": "san-francisco-running-company",
+    "title": "Saturday morning group trail run",
+    "starts_at_local": "2026-12-26T08:00",
+    "status": "cancelled",
+    "location": "San Francisco Running Company, 247 Shoreline Highway, Mill Valley",
+    "notes": "The shop has canceled its usual Saturday group trail run.",
+    "research_notes": "The dated cancellation row includes 6 PM even though it says there is no run. The 8 AM field identifies the normal Saturday slot that was canceled, not a start for a replacement event.",
+    "location_info": {
+      "area": "marin",
+      "neighborhood": "Mill Valley",
+      "directions_query": "San Francisco Running Company, 247 Shoreline Highway, Mill Valley"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-013ae37e5fe7",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "evt-284cd0f6c0ce",
+    "club_id": "san-francisco-running-company",
+    "title": "Saturday Group Trail Run with Altra",
+    "starts_at_local": "2027-01-02T08:00",
+    "status": "published",
+    "location": "San Francisco Running Company, 247 Shoreline Highway, Mill Valley",
+    "notes": "Meet at the Mill Valley shop for the Altra group trail run.",
+    "research_notes": "Date-specific entry gives January 2 at 8 AM. The same organizer page places the Saturday runs at the Mill Valley shop. Its approximate usual routes do not confirm this event's distances.",
+    "location_info": {
+      "area": "marin",
+      "neighborhood": "Mill Valley",
+      "directions_query": "San Francisco Running Company, 247 Shoreline Highway, Mill Valley"
+    },
+    "run_details": {
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-013ae37e5fe7",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "evt-9eb308a24488",
+    "club_id": "kezar-track-club",
+    "title": "Kezar Stadium Workout",
+    "starts_at_local": "2026-12-27T10:00",
+    "status": "published",
+    "location": "Kezar Stadium, 670 Kezar Dr, San Francisco",
+    "notes": "Expect stadium stairs, ladders, sprints and functional exercises.",
+    "ends_at_local": "2026-12-27T12:00",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Golden Gate Park / Panhandle",
+      "directions_query": "Kezar Stadium, 670 Kezar Dr, San Francisco"
+    },
+    "run_details": {
+      "cost": "Free",
+      "rsvp": "Book on Sweatpals.",
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-391980223466",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "evt-7d5e5c7a064a",
+    "club_id": "kezar-track-club",
+    "title": "Kezar Stadium Workout",
+    "starts_at_local": "2027-01-03T10:00",
+    "status": "published",
+    "location": "Kezar Stadium, 670 Kezar Dr, San Francisco",
+    "notes": "Expect stadium stairs, ladders, sprints and functional exercises.",
+    "ends_at_local": "2027-01-03T12:00",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Golden Gate Park / Panhandle",
+      "directions_query": "Kezar Stadium, 670 Kezar Dr, San Francisco"
+    },
+    "run_details": {
+      "cost": "Free",
+      "rsvp": "Book on Sweatpals.",
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-11b478a8b353",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "evt-2b39518d3a8c",
+    "club_id": "that-girl-run-club",
+    "title": "Giddy Up Run",
+    "starts_at_local": "2026-12-23T18:00",
+    "status": "published",
+    "location": "Oak and Baker Streets, southeast corner of the Panhandle",
+    "notes": "An easy loop through the Panhandle and Golden Gate Park.",
+    "ends_at_local": "2026-12-23T19:30",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Golden Gate Park / Panhandle",
+      "directions_query": "Baker Street and Oak Street, San Francisco"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "4 miles",
+          "min_miles": 4,
+          "max_miles": 4
+        }
+      ],
+      "pace": "Easy and open to all paces",
+      "cost": "Free",
+      "rsvp": "Book on Sweatpals.",
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-04a472a0d1e8",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "evt-17ea4abfc124",
+    "club_id": "that-girl-run-club",
+    "title": "Giddy Up Run",
+    "starts_at_local": "2026-12-30T18:00",
+    "status": "published",
+    "location": "Oak and Baker Streets, southeast corner of the Panhandle",
+    "notes": "An easy loop through the Panhandle and Golden Gate Park.",
+    "ends_at_local": "2026-12-30T19:30",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Golden Gate Park / Panhandle",
+      "directions_query": "Baker Street and Oak Street, San Francisco"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "4 miles",
+          "min_miles": 4,
+          "max_miles": 4
+        }
+      ],
+      "pace": "Easy and open to all paces",
+      "cost": "Free",
+      "rsvp": "Book on Sweatpals.",
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-b5514cfc4aa2",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "evt-9c651ba05204",
+    "club_id": "fog-city-run",
+    "title": "Fog City Run",
+    "starts_at_local": "2026-12-23T18:30",
+    "status": "published",
+    "location": "The Blue Light, 1979 Union St, San Francisco",
+    "notes": "Arrive by 6:15 PM at The Blue Light. Bring exact change if you can.",
+    "ends_at_local": "2026-12-23T19:30",
+    "needs_review": true,
+    "research_notes": "Read the date-specific Heylo event and public organizer site. The written arrival instructions give 1979 Union, while the Heylo map field says 1977. Use the address on the organizer's site.",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Marina / Presidio",
+      "directions_query": "The Blue Light, 1979 Union St, San Francisco"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "About 5K",
+          "min_miles": 3.1,
+          "max_miles": 3.1
+        }
+      ],
+      "cost": "$5 cash",
+      "rsvp": "Register when you arrive.",
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-c15a1f0e9cc9",
+    "checked_on": "2026-12-21",
+    "additional_source_ids": [
+      "src-a3f285698652"
+    ]
+  },
+  {
+    "id": "evt-f24c18d56a4e",
+    "club_id": "fog-city-run",
+    "title": "Fog City Run",
+    "starts_at_local": "2026-12-30T18:30",
+    "status": "published",
+    "location": "The Blue Light, 1979 Union St, San Francisco",
+    "notes": "Arrive by 6:15 PM at The Blue Light. Bring exact change if you can.",
+    "ends_at_local": "2026-12-30T19:30",
+    "needs_review": true,
+    "research_notes": "Read the date-specific Heylo event and public organizer site. The written arrival instructions give 1979 Union, while the Heylo map field says 1977. Use the address on the organizer's site.",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Marina / Presidio",
+      "directions_query": "The Blue Light, 1979 Union St, San Francisco"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "About 5K",
+          "min_miles": 3.1,
+          "max_miles": 3.1
+        }
+      ],
+      "cost": "$5 cash",
+      "rsvp": "Register when you arrive.",
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-9d53bef12e26",
+    "checked_on": "2026-12-21",
+    "additional_source_ids": [
+      "src-a3f285698652"
+    ]
+  },
+  {
+    "id": "evt-e8450cb5137f",
+    "club_id": "marin-running-club",
+    "title": "Tuesday Night Bunny Run",
+    "starts_at_local": "2026-12-22T18:00",
+    "status": "published",
+    "location": "Tennessee Valley Trailhead and Miwok Stables parking lot, Mill Valley",
+    "notes": "There is no running water at the trailhead. Bring what you need.",
+    "ends_at_local": "2026-12-22T19:00",
+    "location_info": {
+      "area": "marin",
+      "neighborhood": "Marin Headlands",
+      "directions_query": "Tennessee Valley Trailhead parking lot, Mill Valley"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "3.5 miles",
+          "min_miles": 3.5,
+          "max_miles": 3.5
+        }
+      ],
+      "pace": "About 9–11 min/mile",
+      "beginner_friendly": true,
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-e20cb81dbedf",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "evt-71995d0c5e8f",
+    "club_id": "marin-running-club",
+    "title": "Thursday Night Trail Runs",
+    "starts_at_local": "2026-12-24T18:00",
+    "status": "published",
+    "location": "Tennessee Valley Trailhead and Miwok Stables parking lot, Mill Valley",
+    "notes": "There is no running water at the trailhead. Bring what you need.",
+    "ends_at_local": "2026-12-24T19:00",
+    "location_info": {
+      "area": "marin",
+      "neighborhood": "Marin Headlands",
+      "directions_query": "Tennessee Valley Trailhead parking lot, Mill Valley"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "Beginner loop",
+          "min_miles": 3,
+          "max_miles": 4
+        },
+        {
+          "label": "Intermediate loop",
+          "min_miles": 5,
+          "max_miles": 6
+        }
+      ],
+      "pace": "Beginner around 13 min/mile or slower. Intermediate around 11 min/mile or slower.",
+      "beginner_friendly": true,
+      "meeting_point": "listed",
+      "no_drop": true
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-36fb31efa98f",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "evt-3a882a03f032",
+    "club_id": "marin-running-club",
+    "title": "Thursday Night Trail Runs",
+    "starts_at_local": "2026-12-31T18:00",
+    "status": "published",
+    "location": "Tennessee Valley Trailhead and Miwok Stables parking lot, Mill Valley",
+    "notes": "There is no running water at the trailhead. Bring what you need.",
+    "ends_at_local": "2026-12-31T19:00",
+    "location_info": {
+      "area": "marin",
+      "neighborhood": "Marin Headlands",
+      "directions_query": "Tennessee Valley Trailhead parking lot, Mill Valley"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "Beginner loop",
+          "min_miles": 3,
+          "max_miles": 4
+        },
+        {
+          "label": "Intermediate loop",
+          "min_miles": 5,
+          "max_miles": 6
+        }
+      ],
+      "pace": "Beginner around 13 min/mile or slower. Intermediate around 11 min/mile or slower.",
+      "beginner_friendly": true,
+      "meeting_point": "listed",
+      "no_drop": true
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-8b82397edb80",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "evt-6c06996c33c6",
+    "club_id": "sf-mission-fun-runs",
+    "title": "Mission 5K at Asiento",
+    "starts_at_local": "2026-12-21T18:30",
+    "status": "published",
+    "location": "Asiento, 2730 21st St, San Francisco",
+    "notes": "The club's last run of 2026 starts and ends at Asiento, with drinks and snacks afterward.",
+    "ends_at_local": "2026-12-21T20:30",
+    "location_info": {
+      "area": "sf",
+      "directions_query": "Asiento, 2730 21st St, San Francisco"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "5K",
+          "min_miles": 3.1,
+          "max_miles": 3.1
+        }
+      ],
+      "pace": "Moderate. The group aims to keep runners together.",
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-fee696e4efe2",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "evt-be8699a52359",
+    "club_id": "sf-mission-fun-runs",
+    "title": "Mission 5K fun run",
+    "starts_at_local": "2027-01-04T18:30",
+    "status": "unconfirmed",
+    "location": "Meeting point to be announced",
+    "notes": "Check Meetup for the starting bar before heading out.",
+    "ends_at_local": "2027-01-04T20:30",
+    "needs_review": true,
+    "location_info": {
+      "area": "sf"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "5K",
+          "min_miles": 3.1,
+          "max_miles": 3.1
+        }
+      ],
+      "meeting_point": "pending"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-f9198c987188",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "evt-ff907c980eec",
+    "club_id": "slow-runners-club",
+    "title": "Sunday Morning Run",
+    "starts_at_local": "2026-12-27T10:00",
+    "status": "published",
+    "location": "Southeast corner of the Panhandle near the William McKinley statue, San Francisco",
+    "notes": "Meet at 10 AM, warm up at 10:10 and head out at 10:15. Coffee afterward.",
+    "ends_at_local": "2026-12-27T12:00",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Golden Gate Park / Panhandle",
+      "directions_query": "William McKinley Statue, Panhandle, San Francisco"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "5K",
+          "min_miles": 3.1,
+          "max_miles": 3.1
+        }
+      ],
+      "pace": "All paces welcome. Suggested pace is 10–15 min/mile.",
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-92689abdc901",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "evt-651a144e0a4d",
+    "club_id": "slow-runners-club",
+    "title": "Sunday Morning Run",
+    "starts_at_local": "2027-01-03T10:00",
+    "status": "published",
+    "location": "Southeast corner of the Panhandle near the William McKinley statue, San Francisco",
+    "notes": "Meet at 10 AM, warm up at 10:10 and head out at 10:15. Coffee afterward.",
+    "ends_at_local": "2027-01-03T12:00",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Golden Gate Park / Panhandle",
+      "directions_query": "William McKinley Statue, Panhandle, San Francisco"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "5K",
+          "min_miles": 3.1,
+          "max_miles": 3.1
+        }
+      ],
+      "pace": "All paces welcome. Suggested pace is 10–15 min/mile.",
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-a3711be296a8",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "evt-d6ef04ca8508",
+    "club_id": "san-francisco-frontrunners",
+    "title": "Thursday evening run/walk",
+    "starts_at_local": "2026-12-24T18:30",
+    "status": "cancelled",
+    "location": "Harvey Milk Memorial Branch Library back patio, 1 Jose Sarria Ct, San Francisco",
+    "notes": "The Christmas Eve run is canceled. The club meets at McLaren Lodge on Christmas morning.",
+    "research_notes": "The Christmas module is the dated cancellation notice. The time and location identify the usual Thursday evening slot from the club's recorded regular schedule.",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Castro"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-fe8235145e94",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "evt-e66627c68e48",
+    "club_id": "san-francisco-hash-house-harriers",
+    "title": "SFH3 Run #2329",
+    "starts_at_local": "2026-12-28T18:15",
+    "status": "unconfirmed",
+    "location": "Start location not yet announced",
+    "notes": "Check the club's run list for the meeting point before going.",
+    "needs_review": true,
+    "research_notes": "The individual detail page returned HTTP 406 to a public request. The organizer's public runs list supplied the date and meeting information.",
+    "location_info": {
+      "area": "sf"
+    },
+    "run_details": {
+      "meeting_point": "pending"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-e0d215d8e03e",
+    "checked_on": "2026-12-21",
+    "additional_source_ids": [
+      "src-77cf9921e998"
+    ]
+  },
+  {
+    "id": "evt-e3ec053da6d8",
+    "club_id": "san-francisco-hash-house-harriers",
+    "title": "SFH3 New Year's Day Trail #2338",
+    "starts_at_local": "2027-01-01T13:00",
+    "status": "published",
+    "location": "Behind McLaren Lodge, Golden Gate Park, San Francisco",
+    "notes": "Meet behind McLaren Lodge.",
+    "research_notes": "The individual detail page returned HTTP 406 to a public request. The organizer's public runs list supplied the date and meeting information.",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Golden Gate Park / Panhandle"
+    },
+    "run_details": {
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-e0d215d8e03e",
+    "checked_on": "2026-12-21",
+    "additional_source_ids": [
+      "src-70b0308d7128"
+    ]
+  },
+  {
+    "id": "evt-bff0f9087e4a",
+    "club_id": "san-francisco-road-runners-club",
+    "title": "Track Tuesday: Morning",
+    "starts_at_local": "2027-01-05T06:30",
+    "status": "published",
+    "location": "Kezar Stadium, San Francisco",
+    "notes": "Workout details usually go to the track email list one to three days beforehand.",
+    "ends_at_local": "2027-01-05T08:00",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Golden Gate Park / Panhandle",
+      "directions_query": "Kezar Stadium, 670 Kezar Dr, San Francisco"
+    },
+    "run_details": {
+      "access": "Members and nonmembers trying the workout with the online waiver.",
+      "participation": "waiver_required",
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-aef1ffc35379",
+    "checked_on": "2026-12-21",
+    "additional_source_ids": [
+      "src-06b3cf759d4a"
+    ]
+  },
+  {
+    "id": "evt-c1545a035147",
+    "club_id": "san-francisco-road-runners-club",
+    "title": "Track Tuesday: Evening",
+    "starts_at_local": "2027-01-05T18:30",
+    "status": "published",
+    "location": "Kezar Stadium, San Francisco",
+    "notes": "Workout details usually go to the track email list one to three days beforehand.",
+    "ends_at_local": "2027-01-05T20:00",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Golden Gate Park / Panhandle",
+      "directions_query": "Kezar Stadium, 670 Kezar Dr, San Francisco"
+    },
+    "run_details": {
+      "access": "Members and nonmembers trying the workout with the online waiver.",
+      "participation": "waiver_required",
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-686c98ac9ded",
+    "checked_on": "2026-12-21",
+    "additional_source_ids": [
+      "src-06b3cf759d4a"
+    ]
+  },
+  {
+    "id": "evt-27e3832ebdf9",
+    "club_id": "san-francisco-road-runners-club",
+    "title": "Wednesday Fun Run in the Presidio",
+    "starts_at_local": "2027-01-06T18:00",
+    "status": "published",
+    "location": "Sports Basement Presidio, Dairy or Lodge section, San Francisco",
+    "notes": "Meet inside Sports Basement in the Dairy or Lodge section.",
+    "ends_at_local": "2027-01-06T19:00",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Marina / Presidio",
+      "directions_query": "Sports Basement Presidio, 610 Old Mason St, San Francisco"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "No-drop short route",
+          "min_miles": 3,
+          "max_miles": 3
+        },
+        {
+          "label": "Longer route",
+          "min_miles": 5,
+          "max_miles": 6
+        }
+      ],
+      "pace": "Longer route about 8:45–10:00 min/mile with hill regroups.",
+      "participation": "waiver_required",
+      "meeting_point": "listed",
+      "access": "Members and nonmembers with the online waiver."
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-303faec857d5",
+    "checked_on": "2026-12-21",
+    "additional_source_ids": [
+      "src-06b3cf759d4a"
+    ]
+  },
+  {
+    "id": "evt-5c1f2b1d9297",
+    "club_id": "san-francisco-road-runners-club",
+    "title": "Thursday Ferry Building Tempo",
+    "starts_at_local": "2027-01-07T19:00",
+    "status": "published",
+    "location": "In front of the Ferry Building, San Francisco",
+    "notes": "A short warmup and tempo running. The group sometimes gets dinner afterward.",
+    "ends_at_local": "2027-01-07T20:00",
+    "location_info": {
+      "area": "sf",
+      "directions_query": "Ferry Building, San Francisco"
+    },
+    "run_details": {
+      "distances": [
+        {
+          "label": "3–6 miles",
+          "min_miles": 3,
+          "max_miles": 6
+        }
+      ],
+      "participation": "waiver_required",
+      "meeting_point": "listed",
+      "access": "Members and nonmembers trying the run with the online waiver."
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-c9afe4f1e283",
+    "checked_on": "2026-12-21",
+    "additional_source_ids": [
+      "src-06b3cf759d4a"
+    ]
+  },
+  {
+    "id": "evt-22ef97e84c68",
+    "club_id": "island-run-club",
+    "title": "Island Run Club",
+    "starts_at_local": "2026-12-24T18:19",
+    "status": "published",
+    "location": "Treasure Island Ferry Landing, 2 Avenue of the Palms, San Francisco",
+    "notes": "The group usually runs around Treasure Island and sometimes takes the ferry to run along the Embarcadero.",
+    "research_notes": "The host's visible date and time identify this occurrence. Its calendar metadata supplies a date without a reliable local time.",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Treasure Island",
+      "directions_query": "Treasure Island Ferry Landing, 2 Avenue of the Palms, San Francisco"
+    },
+    "run_details": {
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-5fa1796ba17c",
+    "checked_on": "2026-12-21",
+    "additional_source_ids": [
+      "src-0d362c009060"
+    ]
+  },
+  {
+    "id": "evt-ac96dda09ea4",
+    "club_id": "island-run-club",
+    "title": "Island Run Club",
+    "starts_at_local": "2026-12-31T18:19",
+    "status": "published",
+    "location": "Treasure Island Ferry Landing, 2 Avenue of the Palms, San Francisco",
+    "notes": "The group usually runs around Treasure Island and sometimes takes the ferry to run along the Embarcadero.",
+    "research_notes": "The host's visible date and time identify this occurrence. Its calendar metadata supplies a date without a reliable local time.",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Treasure Island",
+      "directions_query": "Treasure Island Ferry Landing, 2 Avenue of the Palms, San Francisco"
+    },
+    "run_details": {
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-85c5e43b0ff9",
+    "checked_on": "2026-12-21",
+    "additional_source_ids": [
+      "src-0d362c009060"
+    ]
+  },
+  {
+    "id": "evt-cb8817bb398b",
+    "club_id": "nth-degree-athletic-club",
+    "title": "Miles and Coffee",
+    "starts_at_local": "2026-12-24T07:30",
+    "status": "published",
+    "location": "Rise & Grind Coffee and Tea, 8th Avenue, San Francisco",
+    "notes": "Meet at Rise & Grind for the holiday-week run.",
+    "ends_at_local": "2026-12-24T08:30",
+    "location_info": {
+      "area": "sf",
+      "directions_query": "Rise & Grind Coffee and Tea, 8th Avenue, San Francisco"
+    },
+    "run_details": {
+      "rsvp": "Check the Heylo event for joining details.",
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-4214975ce657",
+    "checked_on": "2026-12-21"
+  },
+  {
+    "id": "evt-6dfb1320fd0d",
+    "club_id": "nth-degree-athletic-club",
+    "title": "Miles and Coffee",
+    "starts_at_local": "2026-12-31T07:30",
+    "status": "published",
+    "location": "Rise & Grind Coffee and Tea, 8th Avenue, San Francisco",
+    "notes": "Meet at Rise & Grind for the holiday-week run.",
+    "ends_at_local": "2026-12-31T08:30",
+    "location_info": {
+      "area": "sf",
+      "directions_query": "Rise & Grind Coffee and Tea, 8th Avenue, San Francisco"
+    },
+    "run_details": {
+      "rsvp": "Check the Heylo event for joining details.",
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-acfb604557f9",
+    "checked_on": "2026-12-21"
   }
 ]

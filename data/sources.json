@@ -4773,5 +4773,329 @@
     "roles": [
       "event"
     ]
+  },
+  {
+    "id": "src-c5b6ea4ddbe6",
+    "url": "https://dserunners.com/event/stern-grove-4m-3/?instance_id=4025",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-6893828d31e5",
+    "url": "https://www.active.com/san-francisco-ca/running/distance-running-races/stern-grove-4-mile-2026-109617641",
+    "authority": "host",
+    "roles": [
+      "registration"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-8c3c27b337ba",
+    "url": "https://dserunners.com/event/polo-field-5k-kids-run-5/?instance_id=4068",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-6dc523a9f129",
+    "url": "https://www.heylo.com/event/-P7nCGk2b5E8xRnX4ZvG",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-f6958554afdb",
+    "url": "https://www.heylo.com/event/-P7dZOayAibyclwrKmRr",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-be8970a962fe",
+    "url": "https://www.heylo.com/event/-P7nyIvR1BGp6dVmVRj4",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-bced301ce8ee",
+    "url": "https://www.meetup.com/founders-running-club/events/bnvwbvyjcqbjc/",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-0c32754e2ac1",
+    "url": "https://luma.com/3q3r3ptq",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-078e570801fe",
+    "url": "https://luma.com/rk89o6rm",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-6ee0215631c4",
+    "url": "https://luma.com/1zg17y5k",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-554f43f00e79",
+    "url": "https://luma.com/p6irb2ul",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-391980223466",
+    "url": "https://sweatpals.com/event/stadium-workout/2026-12-27",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-11b478a8b353",
+    "url": "https://sweatpals.com/event/stadium-workout/2027-01-03",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-04a472a0d1e8",
+    "url": "https://sweatpals.com/event/giddy-up-run/2026-12-23",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-b5514cfc4aa2",
+    "url": "https://sweatpals.com/event/giddy-up-run/2026-12-30",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-c15a1f0e9cc9",
+    "url": "https://www.heylo.com/event/39497417-07e7-4fe7-89da-02cd17f561ba",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-9d53bef12e26",
+    "url": "https://www.heylo.com/event/59faebc2-219c-4a86-96cc-1e929f6f2a65",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-e20cb81dbedf",
+    "url": "https://www.meetup.com/marin-running-club/events/317681796/",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-36fb31efa98f",
+    "url": "https://www.meetup.com/marin-running-club/events/317710176/",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-8b82397edb80",
+    "url": "https://www.meetup.com/marin-running-club/events/317753923/",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-fee696e4efe2",
+    "url": "https://www.meetup.com/missionfunruns/events/317667203/",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-f9198c987188",
+    "url": "https://www.meetup.com/missionfunruns/events/317815269/",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-92689abdc901",
+    "url": "https://www.meetup.com/slowrunnerssf/events/316888270/",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-a3711be296a8",
+    "url": "https://www.meetup.com/slowrunnerssf/events/317563487/",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-77cf9921e998",
+    "url": "https://www.sfh3.com/runs/6641",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-70b0308d7128",
+    "url": "https://www.sfh3.com/runs/6713",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-aef1ffc35379",
+    "url": "https://www.sfrrc.org/content.aspx?club_id=798031&item_id=3151157&page_id=4002",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-686c98ac9ded",
+    "url": "https://www.sfrrc.org/content.aspx?club_id=798031&item_id=3151209&page_id=4002",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-303faec857d5",
+    "url": "https://www.sfrrc.org/content.aspx?club_id=798031&item_id=3151261&page_id=4002",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-c9afe4f1e283",
+    "url": "https://www.sfrrc.org/content.aspx?club_id=798031&item_id=3151313&page_id=4002",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-5fa1796ba17c",
+    "url": "https://www.tisf.com/events/island-run-club-dec-24",
+    "authority": "host",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-85c5e43b0ff9",
+    "url": "https://www.tisf.com/events/island-run-club-dec-31",
+    "authority": "host",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-4214975ce657",
+    "url": "https://www.heylo.com/event/0606ce49-1bbd-4291-b58a-3595540afdab",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-acfb604557f9",
+    "url": "https://www.heylo.com/event/038b6112-4170-4c10-8dbe-0bf2d1cb404b",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-e973026676fd",
+    "url": "https://runningwylder.co/blogs/run-club-roundup/run-club-roundup-07-29-08-03",
+    "authority": "secondary",
+    "roles": [
+      "directory"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-eda179bbea4a",
+    "url": "https://runningcrews.com/crews/track-friday-track-club-san-francisco",
+    "authority": "secondary",
+    "roles": [
+      "directory"
+    ],
+    "access": "public"
   }
 ]

@@ -1,8 +1,8 @@
 [
   {
     "club_id": "a-runner-s-mind-run-club",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-07",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-cfb5a06c9bcc",
@@ -171,13 +171,26 @@
             "notes": "Cached copy November 23: Presidio Pursuit 2026 page still shows Sun, Nov 15 (past); no later event."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Compare the store page and next Strava event for the exact store or corner and current distance options.",
+        "source_checks": [
+          {
+            "source_id": "src-1a8af21c3895",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The Strava club profile identifies A Runner's Mind in San Francisco. The signed-out page did not expose a dated holiday run or resolve the route-distance discrepancy.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "achilles-san-francisco-bay-area",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-07",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-ccb32ffc834c",
@@ -242,13 +255,26 @@
             "notes": "The automated refresh got no readable post text from the chapter Facebook page on November 23, 2026; not evidence of inactivity."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-ccb32ffc834c",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The chapter page describes guided running, walking and riding. It did not supply a dated public holiday workout.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "almost-friday-run-club-san-francisco",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-11-25",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-dd348171cddd",
@@ -324,13 +350,26 @@
             "notes": "Cached copy November 23: Almost Friday Run Club, Golden Gate Park, Thursdays. Secondary."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-5db60459044e",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. Strava exposed a public historical weather-cancellation post and limited club information. That post is not a holiday update, and full group details require signing in.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "anti-racist-run-club",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-07",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-dd348171cddd",
@@ -406,13 +445,26 @@
             "notes": "Nov 23, 2026 evidence fetch returned too little page text to read (may need a browser); not reread. The earlier read showed a past March 29, 2026 co-hosted run; not evidence of any change."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-f013d8f5516e",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The public Strava profile confirms the group identity. The signed-out material did not show a current dated run or corroborate the older Oakland pattern.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "arrow-run-club",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-23",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "identity_unresolved",
     "reference_source_ids": [],
     "notes": "No reliable SF or Bay Area identity or organizer channel was found in the Nov 9 or Nov 23, 2026 searches. Avoid confusing it with the Florida Gulf Coast University group or the Broken Arrow Skyrace race series.",
@@ -434,13 +486,19 @@
         "summary": "Second pass: searched 'Arrow Run Club' with San Francisco again; no SF or Bay Area organizer, social account or event page appeared, only other clubs' directories. Identity is still unresolved, and no schedule or run was recorded.",
         "next_steps": "Ask whoever suggested the club for a link or handle; by Dec 23, 2026, search Strava, Heylo and Instagram for alternate spellings. Don't record a schedule until the identity is confirmed.",
         "source_checks": []
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Searched the exact name with San Francisco and December 2026. The exact-name club result was Florida Gulf Coast University's organization. A local organizer was not identified.",
+        "next_steps": "Look for an SF organizer handle or a dated local listing that connects the requested name to a specific club.",
+        "source_checks": []
       }
     ]
   },
   {
     "club_id": "bay-area-run-club",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-14",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "no_current_details",
     "reference_source_ids": [
       "src-29c59097db6f",
@@ -543,13 +601,26 @@
             "notes": "Opened the public Shared Space Studios page directly. Its last specific date is November 21, with a separate March teaser that gives no day or start."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-29c59097db6f",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The BARC landing page describes an all-paces Bay Area club. It does not identify a holiday date with a confirmed San Francisco start.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "bay-area-run-crew",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-11-30",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "no_current_details",
     "reference_source_ids": [
       "src-cbb8a0aff367",
@@ -702,13 +773,26 @@
             "notes": "Cached copy November 23: 'Join BARC every week for a themed running adventure!' REI/Mission, Thursdays/Saturdays. Secondary; not confirmed by the organizer."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the events calendar and Eventbrite for the first January listing and verify its city before assigning a Bay Area region.",
+        "source_checks": [
+          {
+            "source_id": "src-369dd24b634e",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The events page describes holiday-light runs in Willow Glen and San Carlos on December 3 and 10. Those listings are outside San Francisco and have passed.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "black-girls-run-san-francisco-bay-area",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-23",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "no_current_details",
     "reference_source_ids": [
       "src-5f357b87ce6c",
@@ -761,13 +845,26 @@
             "notes": "Nov 23, 2026 copy lists national meetups only: Good Life Halfsy (Nov 8, 2026), Run Gasparilla (Feb 21–22, 2027), Love Run Philly (Mar 21, 2027), Ohio Health Capital City Half (Apr 24, 2027). No Bay Area event."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-5f357b87ce6c",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The national site has a San Francisco/Bay Area chapter page. The public chapter material inspected gave no dated holiday meetup.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "black-men-run-bay-area",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-04",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-c453e1efbd7c",
@@ -855,13 +952,26 @@
             "notes": "Public profile read Nov 23, 2026 by web fetch: chapter bio (truncated); 1,785 followers. Newest grid item Nov 21, 2026 (a collaborator video, generic alt text); the Sept 15, 2026 poster for the Sept 19 third-Saturday meetup at REI, 840 Brennan St, is still the latest dated meetup visible. No December run or Thanksgiving notice; captions not shown."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-c453e1efbd7c",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The chapter page describes first Saturdays at Renegade Running in Oakland and rotating third Saturdays. It does not establish a specific holiday meetup.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "bv-run-club",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-11-24",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-dd348171cddd",
@@ -965,13 +1075,26 @@
             "notes": "Read Nov 23, 2026: 'BV Running Club', 'Proud to cross the starting line', West Bluff Picnic Area, Wednesdays/Saturdays. No times or dated runs."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-6423f21f5418",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The public Strava data is a rolling series with a next occurrence. It does not independently establish a separate holiday date.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "chai-and-miles",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-07",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-b2268376f7dd",
@@ -1075,13 +1198,26 @@
             "notes": "The evidence fetch and a later WebFetch on November 23 both failed with a TLS internal-error alert. Not inspected; this does not establish that the page was removed."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-97ff0c408cc6",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. Public Instagram profile metadata describes a Friday 7 AM Baker and Oak pattern. No accessible dated post established a holiday date or confirmed the separate Monday lead.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "cooldown-san-francisco",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-13",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-7a8fdf27cff2",
@@ -1272,13 +1408,26 @@
             "notes": "The text fetch did not expose the event. Opened the signed-out plan in Chromium and read the rendered December 7 listing: 6:30–8:30 PM, free 1–3 mile walk/run/jog. The location is only San Francisco, and no cancellation was visible."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "The automated retrieval did not verify a dated holiday run.",
+        "next_steps": "Open the next GetPie event card in a browser and reconcile its timestamp with the 6 PM standing schedule before publishing a meeting point.",
+        "source_checks": [
+          {
+            "source_id": "src-1a92085af786",
+            "method": "unavailable",
+            "notes": "Signed-out public retrieval yielded no usable event content. Insufficient public page text; may require browser or sign-in.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "custom-fit-run-club",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-07",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-8d7aa3455a2b",
@@ -1373,20 +1522,36 @@
             "notes": "Organizer-linked public GymMaster group-class package landing page read in Chrome. Lists two paid class bundles and Back to Login, with no location, Studio 2 mapping or public dated Run Club session. No package was selected and no signup, credentials, payment or terms were submitted."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Check the next class schedule and the club app for the December or January card and the named Studio 2 address.",
+        "source_checks": [
+          {
+            "source_id": "src-5d2a3c43cb86",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The service page describes a weekly 5K and a coach-led warmup. A date-specific Studio 2 address was not established.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "dolphin-south-end-runners",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-11-30",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-24",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-222bc0c9ca66",
       "src-b3e1f4a7c5dc",
       "src-204eccd3e3f7",
       "src-c5ea820837ac",
-      "src-d2fa9427eff5"
+      "src-d2fa9427eff5",
+      "src-c5b6ea4ddbe6",
+      "src-6893828d31e5",
+      "src-8c3c27b337ba"
     ],
     "notes": "The weekly pattern comes from a directory; the DSE race calendar lists each Sunday race (9 AM unless noted) and weeks without one. Race editions are tracked in races.json. The December 13 conflict recorded November 9 no longer appears: the full calendar lists the Rainbow Falls Festivus 5K and the non-DSE view lists only December 20.",
     "research_log": [
@@ -1477,13 +1642,41 @@
             "notes": "Directory listing (cached November 23, 2026; says hand-checked September 16, 2026) still gives Sundays 9 AM rotating among Golden Gate Park, Crissy Field and Lake Merced, 2-6+ miles, $2-$5 (older than the club's current fees)."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Rechecked the Stern Grove location conflict and confirmed the January 3 Polo Field race and kids run.",
+        "next_steps": "Recheck the DSE and Active pages before December 27 for the unresolved Stern Grove start and fees, then check the January 3 kids-run timing.",
+        "source_checks": [
+          {
+            "source_id": "src-204eccd3e3f7",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The race calendar lists the December 27 Stern Grove 4M and January 3 Polo Field 5K and Kids Run. These are race editions.",
+            "observed_on": "2026-12-17"
+          },
+          {
+            "source_id": "src-c5b6ea4ddbe6",
+            "method": "page",
+            "notes": "Public DSE event page still gives December 27 at 9 AM and 33rd Avenue at Wawona. The page says $5 nonmember and $3 standard member."
+          },
+          {
+            "source_id": "src-6893828d31e5",
+            "method": "page",
+            "notes": "Read the organizer-linked Active listing. The dated data still gives December 27 at 9 AM PST and 34th Avenue at Wawona."
+          },
+          {
+            "source_id": "src-8c3c27b337ba",
+            "method": "page",
+            "notes": "Read the organizer's January 3 edition. The 5K begins at 9 AM on the south side of the Polo Field. The roughly half-mile kids run follows, without a clock start."
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "elcid-run-club",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-23",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "identity_unresolved",
     "reference_source_ids": [],
     "notes": "Searches on Nov 9 and Nov 23, 2026 (exact name, spacing variants, and Mission/Valencia bar variants) found no credible SF organizer. No schedule recorded.",
@@ -1505,13 +1698,19 @@
         "summary": "Second pass: searched 'ElCid Run Club' and 'El Cid Run Club' with San Francisco again; no matching organizer, social account or event page appeared, only other clubs' directories. Identity is still unresolved, and no schedule or run was recorded.",
         "next_steps": "Ask whoever suggested the club for a handle or link; by Dec 23, 2026, check whether a Mission bar of that name hosts a run on Instagram, Strava or Heylo. Don't add a schedule without identification evidence.",
         "source_checks": []
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Searched the supplied name with San Francisco, December 2026 and running. The search did not return a reliable local organizer or dated outing.",
+        "next_steps": "Check El Cid and ElCid spelling variants in local club and venue calendars for a verifiable organizer and meeting point.",
+        "source_checks": []
       }
     ]
   },
   {
     "club_id": "electric-athletic-club",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-14",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-6335577a7513",
@@ -1639,13 +1838,26 @@
             "notes": "Opened the organizer FAQ. It describes Wednesday gatherings and a home base that changes monthly. It did not give a dated December run."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-0a2020b062b6",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The public Heylo group identifies the SF fitness community. No date-specific SF holiday workout with a named venue was established from the inspected page.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "excelsior-running-club",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-11-27",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-a0be45210849",
@@ -1770,13 +1982,26 @@
             "notes": "The automated refresh got no readable text from the Discord invite on November 23, 2026; joining would be needed. Not retried."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "The automated retrieval did not verify a dated holiday run.",
+        "next_steps": "Open the recorded channel in a regular browser and look for an organizer-posted date, local start and meeting point. If the page remains unavailable, look for the club's public RSVP channel.",
+        "source_checks": [
+          {
+            "source_id": "src-7f327a80a403",
+            "method": "unavailable",
+            "notes": "Signed-out public retrieval yielded no usable event content. Insufficient public page text; may require browser or sign-in.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "fat-boys-run-club",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-12",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-8d7aa3455a2b",
@@ -2066,13 +2291,26 @@
             "notes": "Opened the signed-out December 20 Heylo card. It gives 9–10:30 AM PST, Haight and Stanyan, 7–10 miles."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "The automated retrieval did not verify a dated holiday run.",
+        "next_steps": "Open the recorded channel in a regular browser and look for an organizer-posted date, local start and meeting point. If the page remains unavailable, look for the club's public RSVP channel.",
+        "source_checks": [
+          {
+            "source_id": "src-f2a534854a6a",
+            "method": "unavailable",
+            "notes": "Signed-out public retrieval yielded no usable event content. The operation was aborted.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "fog-city-run",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-11-24",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-22",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-a3f285698652",
@@ -2083,7 +2321,9 @@
       "src-6601862debc2",
       "src-426e5898c613",
       "src-0f422276cf15",
-      "src-44801f619b61"
+      "src-44801f619b61",
+      "src-c15a1f0e9cc9",
+      "src-9d53bef12e26"
     ],
     "notes": "Organizer site (November 23) gives every Wednesday 6:30 PM, rain or shine, from The Blue Light, 1979 Union St (arrive 6:15, $5 cash, register on arrival). Heylo lists dated races November 25 and December 2, 2026; its map pin says 1977 Union.",
     "research_log": [
@@ -2235,13 +2475,41 @@
             "notes": "Cached fetch November 23 returned HTTP 403; venue page not inspected."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Confirmed two holiday-week Fog City cards and documented the address discrepancy.",
+        "next_steps": "Before each Wednesday, check the individual Heylo card for a holiday or weather cancellation and confirm the entrance at 1979 Union.",
+        "source_checks": [
+          {
+            "source_id": "src-6601862debc2",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. Two individual December cards were linked from the Heylo group. The organizer's group text gives The Blue Light at 1979 Union Street, while the cards' maps give 1977.",
+            "observed_on": "2026-12-17"
+          },
+          {
+            "source_id": "src-a3f285698652",
+            "method": "page",
+            "notes": "Read the public organizer home page at fogcityrun.com. It gives 1979 Union at The Blue Light, arrive at 6:15 PM for a 6:30 PM start, a hilly route of about 5K and $5 cash on arrival."
+          },
+          {
+            "source_id": "src-c15a1f0e9cc9",
+            "method": "page",
+            "notes": "Public Heylo event data gives December 23, 6:30–7:30 PM PST. The pin gives 1977 Union but the card's arrival note and organizer site give 1979."
+          },
+          {
+            "source_id": "src-9d53bef12e26",
+            "method": "page",
+            "notes": "Public Heylo event data gives December 30, 6:30–7:30 PM PST. The pin gives 1977 Union but the card's arrival note and organizer site give 1979."
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "founders-running-club-san-francisco",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-11",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-685f00ef709e",
@@ -2260,7 +2528,8 @@
       "src-14c1f018865f",
       "src-36ea6ba05bfd",
       "src-aa77d458c495",
-      "src-fd6659b07084"
+      "src-fd6659b07084",
+      "src-bced301ce8ee"
     ],
     "notes": "The club posts Saturday outings to Meetup and Heylo. Check each dated card for the start, since the venue and coffee stop can change. The group calendar can surface replacement permalinks.",
     "research_log": [
@@ -2521,13 +2790,31 @@
             "notes": "The old December 19 permalink returned HTTP 404. The group’s new dated card now provides the venue and time."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "The December 26 Meetup lead needs a current organizer confirmation. The older Luma card does not cover it.",
+        "next_steps": "Check the organizer's latest Meetup events list and Heylo or Luma for a dated December 26 or January 2 card with the exact park meetup. A missing card does not establish a cancellation.",
+        "source_checks": [
+          {
+            "source_id": "src-685f00ef709e",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The previous Luma URL resolves to a December 2023 event at Rideout Fountain with registration closed. It does not describe the December 2026 meetups.",
+            "observed_on": "2026-12-17"
+          },
+          {
+            "source_id": "src-bced301ce8ee",
+            "method": "unavailable",
+            "notes": "Search-result excerpt seen earlier listed December 26 at Murphy Windmill. On December 21 a direct public request returned HTTP 404. A current dated event was not verified."
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "golden-gate-running-club",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-11-28",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-3dfbc1de357a",
@@ -2637,13 +2924,26 @@
             "notes": "Club profile read November 23, 2026 without signing in: profile and request-to-join only, no event list."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Open the individually dated Strava card or weekly-run update to confirm Warming Hut versus McLaren Lodge, then check for a holiday exception.",
+        "source_checks": [
+          {
+            "source_id": "src-443a80f2e5bc",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The public Strava profile confirms the club identity but did not establish which trailhead or waterfront meeting point applies to a specific Sunday.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "half-full-running-club",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-11",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-417394bd4fb3",
@@ -2779,13 +3079,26 @@
             "notes": "Opened the public News page. Its top post is dated December 3 and gives the December 5 special 9 AM start, with more information by email. It gives no December 12 listing."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "The automated retrieval did not verify a dated holiday run.",
+        "next_steps": "Try the club's weekly schedule in a normal browser and look for an individually dated winter run before changing the pattern.",
+        "source_checks": [
+          {
+            "source_id": "src-a1ad67c6363e",
+            "method": "unavailable",
+            "notes": "Signed-out public retrieval yielded no usable event content. Source resolves to a non-public address.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "happy-mile-club",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-07",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-dd348171cddd",
@@ -2902,13 +3215,26 @@
             "notes": "Read Nov 23, 2026: Happy Mile Club, 'Happy miles!', 'Crissy Fields', Sundays."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-db4ff5c51fe0",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The public club homepage describes community runs and social outings. It did not provide a date-specific SF meeting point for the holiday weeks.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "hella-bae-running",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-09",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-6605cca86064",
@@ -3113,13 +3439,26 @@
             "notes": "The direct public read returned HTTP 403. No date, hours, availability or cancellation information could be rechecked."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the next REI San Francisco session or organizer announcement for its date, registration and 840 Brannan start.",
+        "source_checks": [
+          {
+            "source_id": "src-112ec226b19f",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The organizer events page describes its regional group runs. It did not settle any fresh dated REI occurrence during the review window.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "impala-racing-team",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-07",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-ebd29398580b",
@@ -3188,13 +3527,26 @@
             "notes": "Membership page (cached November 23, 2026) unchanged: coached team workouts 1-2 sessions per week for members; applications typically March-April and October-November; applicants attend 4 trial practices; 2026 dues $225, students $130."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "The automated retrieval did not verify a dated holiday run.",
+        "next_steps": "Retry the team site and use an organizer or host calendar for an upcoming group workout and entry requirements.",
+        "source_checks": [
+          {
+            "source_id": "src-ebd29398580b",
+            "method": "unavailable",
+            "notes": "Signed-out public retrieval yielded no usable event content. The operation was aborted.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "marina-run-club",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-12",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-42ed9e9a551f",
@@ -3419,13 +3771,26 @@
             "notes": "Opened the public Luma card and embedded event data. December 19, 8–11 AM PST, 500 Marina Blvd, 3-, 6- or 10-mile routes, all paces, and registration requested."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-3f0dbfafa49f",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The club page has regular weekly runs and directs runners to Instagram or the member community for holiday changes. Its upcoming cards inspected on December 21 were January 10 and 31 BodyRok sessions.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "midnight-runners-san-francisco",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-14",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-27",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-ef38fc4e41c7",
@@ -3443,7 +3808,10 @@
       "src-d2aff2011c40",
       "src-d684a4826c60",
       "src-1b17ec640252",
-      "src-a88effe521c5"
+      "src-a88effe521c5",
+      "src-6dc523a9f129",
+      "src-f6958554afdb",
+      "src-be8970a962fe"
     ],
     "notes": "The San Francisco crew posts individual events in Heylo. Open the dated event for San Francisco time, warmup location, bag drop and any route updates.",
     "research_log": [
@@ -3663,13 +4031,41 @@
             "notes": "Opened the public December 20 Heylo card. It identifies the Christmas Relays as an outside race and links registration. The edition belongs to the race index."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Confirmed Tour de Trees and the last December bootcamp. The earlier December 19 coffee run was canceled.",
+        "next_steps": "Reopen the Tour de Trees and 8K cards the day before those runs. Confirm both meeting points, any weather notice and the finish logistics.",
+        "source_checks": [
+          {
+            "source_id": "src-adc0b4063009",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The Heylo group advertised Tour de Trees and an 8K bootcamp. Its group cards rendered UTC labels in the signed-out extraction, so individual event data is needed for local dates.",
+            "observed_on": "2026-12-17"
+          },
+          {
+            "source_id": "src-6dc523a9f129",
+            "method": "page",
+            "notes": "Read the public Heylo card and its embedded Los Angeles time. Monday December 28 at 6:30 PM PST, back of Pier 39 to Chase Center, six miles."
+          },
+          {
+            "source_id": "src-f6958554afdb",
+            "method": "page",
+            "notes": "Read the public Heylo card and embedded local time. December 30, 6:30 PM PST warmup at Oracle Park. The map points to the separate bag drop at Underdogs Cantina by 6:25 PM."
+          },
+          {
+            "source_id": "src-be8970a962fe",
+            "method": "page",
+            "notes": "Read the public December 19 card. It labels the Saint Frank Espresso Run canceled. The event has already passed."
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "muni-run-club",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-11-28",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-aa860db6ac46",
@@ -3796,13 +4192,26 @@
             "notes": "The organizer’s past 36-Teresita listing advises checking Strava for that route’s distance and being ready to cover it. Its 2025 start, distance and wording about pace do not establish those details for a current outing."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-82ca52c40636",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The public Instagram bio describes usually running Sunday at 9 AM and points to Strava for routes. The bio does not verify a date, route or meeting point.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "new-balance-run-club-san-francisco",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-07",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-b098a7ce42f4"
@@ -3844,13 +4253,26 @@
             "notes": "Nov 23, 2026 copy: 'Join us every Tuesday evening for a great coached track session', 'Tuesday Evening at 6:15pm Kezar Stadium - the NorthEast corner of the track 670 Kezar Dr', 'All are welcome!', 1,295 members. Upcoming Club Event needs sign-up; profile undated."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-b098a7ce42f4",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The Strava profile identifies the San Francisco group. The signed-out profile did not expose a dated holiday card.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "no-fake-sweat",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-07",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-0f5bb8cc1e36",
@@ -3982,13 +4404,26 @@
             "notes": "Nov 23, 2026 fetch returned HTTP 404; this past class page is no longer served at this URL."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-45de4751754f",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The Sweatpals profile showed December 23 Resilience conditioning classes. Those are not identified as group runs.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "nob-hill-run-club",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-11",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-da7258d1f83e",
@@ -4113,13 +4548,26 @@
             "observed_on": "2026-12-03"
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "The automated retrieval did not verify a dated holiday run.",
+        "next_steps": "Open the recorded channel in a regular browser and look for an organizer-posted date, local start and meeting point. If the page remains unavailable, look for the club's public RSVP channel.",
+        "source_checks": [
+          {
+            "source_id": "src-4cb29de2832a",
+            "method": "unavailable",
+            "notes": "Signed-out public retrieval yielded no usable event content. Insufficient public page text; may require browser or sign-in.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "noe-valley-run-club",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-08",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-4b79614fca52",
@@ -4312,13 +4760,26 @@
             "notes": "Opened the public Strava header. It still shows December 15 at 6:30 PM from Noe Valley Town Square. The rolling card’s date is more than seven days out."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "The automated retrieval did not verify a dated holiday run.",
+        "next_steps": "Check the club's three Strava series and chat for January date-specific times, the meeting point and any holiday exceptions.",
+        "source_checks": [
+          {
+            "source_id": "src-1fb702207417",
+            "method": "unavailable",
+            "notes": "Signed-out public retrieval yielded no usable event content. Insufficient public page text; may require browser or sign-in.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "non-binary-run-club-sf",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-07",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-e2e9d172badb",
@@ -4466,13 +4927,26 @@
             "notes": "Read Nov 23, 2026: Non-binary run club, Golden Gate Park, Wednesdays/Sundays."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-e2e9d172badb",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The organizer describes an SF training community for trans and nonbinary runners. The public page inspected did not identify a dated holiday outing.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "north-beach-run-club",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-07",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-394c6c771f9d",
@@ -4594,13 +5068,26 @@
         "summary": "Reviewed the follow-up criteria only; no organizer page was opened and no new run or current schedule was verified. The earlier stale biography remains historical evidence, not proof of inactivity.",
         "next_steps": "By December 7, seek a dated organizer announcement or recent activity before treating the old Wednesday pattern as current. Keep its uncertainty explicit. Do not mark the club inactive or remove it because no recent posts appear; require positive organizer evidence of closure or no local group.",
         "source_checks": []
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Find a new North Beach organizer listing on Instagram or Heylo. The old collaboration card cannot supply the next meeting point.",
+        "source_checks": [
+          {
+            "source_id": "src-3fcb6e81e23e",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The inspected Heylo card is the February 19, 2025 pastry collaboration with Midnight Runners, not current holiday evidence.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "november-project-san-francisco",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-11-30",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-60faee9f02bd",
@@ -4733,13 +5220,26 @@
             "notes": "Evidence fetch on November 23 (served at www.instagram.com) shows only the bio: '6:28am Track Tuesdays at Kezar', '6:28am Wednesdays at Mission Dolores Park', '6:28am Friday Hills at different locations' and the Heylo link. The 6:28 vs 6:29 difference with the official page remains. Posts were not inspected."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-9c688be221ab",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. Heylo listed a December 18 holiday hill and the December 20 relays. Those dates have passed, and venue and holiday plans need a later organizer post.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "nth-degree-athletic-club",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-16",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-23",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-2a3280a9a431",
@@ -4752,7 +5252,9 @@
       "src-8f733b766845",
       "src-665830b1fa00",
       "src-a1b223c9f13b",
-      "src-f3b4526c90ff"
+      "src-f3b4526c90ff",
+      "src-4214975ce657",
+      "src-acfb604557f9"
     ],
     "notes": "The club posts dated events on Heylo. Open the individual card to check Pacific time, the meeting point and any guest instructions; the group card can show UTC.",
     "research_log": [
@@ -4913,13 +5415,36 @@
             "notes": "Opened the public December 7 Heylo card. It shares a Running Wylder and R.A.D. short-loop relay at Pier 70."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Confirmed the Christmas Eve and New Year's Eve morning cards at Rise & Grind.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-2a3280a9a431",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The public Heylo index displayed a December 24 Miles and Coffee card in UTC; the group's December 19 relay shakeout has passed.",
+            "observed_on": "2026-12-17"
+          },
+          {
+            "source_id": "src-4214975ce657",
+            "method": "page",
+            "notes": "Read the individual public Heylo card for December 24. Its embedded time is 7:30–8:30 AM PST and the public location is Rise & Grind on 8th Avenue."
+          },
+          {
+            "source_id": "src-acfb604557f9",
+            "method": "page",
+            "notes": "Read the individual public Heylo card for December 31. Its embedded time is 7:30–8:30 AM PST and the public location is Rise & Grind on 8th Avenue."
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "oh-run-club",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-07",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-394c6c771f9d",
@@ -4990,13 +5515,26 @@
             "notes": "Read Nov 23, 2026: still lists OH! Run Club with Instagram @o.h.run.club; no schedule."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "The recorded channel still needs a manual access check.",
+        "next_steps": "Check an organizer announcement for the next SF run, time and venue through the profile or a public registration link.",
+        "source_checks": [
+          {
+            "source_id": "src-2ba681b4e5b8",
+            "method": "not_checked",
+            "notes": "The public refresher skipped this source because its recorded access is restricted. No page was fetched in this check.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "pac-run-club",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-11",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-870f1f73d8fb",
@@ -5255,13 +5793,26 @@
             "notes": "Opened the signed-out Strava header and embedded event date. Friday, December 11, 7 AM, 2101 Washington St. Public description gives 5K. Additional event details require an account."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "The automated retrieval did not verify a dated holiday run.",
+        "next_steps": "Reopen the organizer calendar and the existing Strava series in a browser. Verify the local start of a dated outing before publishing it.",
+        "source_checks": [
+          {
+            "source_id": "src-870f1f73d8fb",
+            "method": "unavailable",
+            "notes": "Signed-out public retrieval yielded no usable event content. Insufficient public page text; may require browser or sign-in.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "pack-run-club",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-23",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "identity_unresolved",
     "reference_source_ids": [
       "src-870f1f73d8fb",
@@ -5314,13 +5865,26 @@
             "notes": "Nov 23, 2026 copy: bio 'PACK. | Emmen Run Club … Join the pack if you dare', 196 followers, 10 posts, a Strava app link. A club in Emmen, Netherlands, not a San Francisco match."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "The automated retrieval did not verify a dated holiday run.",
+        "next_steps": "Look for a current organizer profile using the full Pack Run Club name. Keep PAC records on their own club until a source connects the names.",
+        "source_checks": [
+          {
+            "source_id": "src-870f1f73d8fb",
+            "method": "unavailable",
+            "notes": "Signed-out public retrieval yielded no usable event content. Insufficient public page text; may require browser or sign-in.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "pamakid-runners-club",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-07",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-426866ffa2e5",
@@ -5400,13 +5964,26 @@
             "notes": "The embedded calendar gave no readable text to the automated refresh on November 23, 2026 (needs JavaScript); the iCal feed was read instead."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "The automated retrieval did not verify a dated holiday run.",
+        "next_steps": "Reopen the public calendar or ICS for a dated workout and verify the year, local time and meeting point.",
+        "source_checks": [
+          {
+            "source_id": "src-e51ce4104c57",
+            "method": "unavailable",
+            "notes": "Signed-out public retrieval yielded no usable event content. read ECONNRESET.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "progression-run-club",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-11-24",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-dd348171cddd",
@@ -5536,13 +6113,26 @@
             "notes": "Cached copy November 23: still lists Progression Run Club 'Monday: Track@ Kezar. Sunday: The Yard in Pacific Heights', Monday 6:30pm, Sunday 8:30am (Long Run). Secondary."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Check the next Hills, track and Sunday event cards or the Yard's announcements for cancellations, address and local start.",
+        "source_checks": [
+          {
+            "source_id": "src-bd7f6c839e30",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The Yard describes coach-led weekly group runs. The public facility page did not confirm a particular holiday occurrence, cancellation or start point.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "queer-run-san-francisco",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-07",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-dd348171cddd",
@@ -5656,13 +6246,26 @@
             "notes": "Read Nov 23, 2026: Queer Run San Francisco (@queerrunsf), Golden Gate Park, Wednesday."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-f2b418ce5eaf",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The Instagram post dated October 20, 2026 announced that evening's cancellation. It does not apply to a December run.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "richmond-run-club",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-11-25",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-d57c6d2b851e",
@@ -5751,13 +6354,26 @@
             "notes": "Read the September 2025 roundup over HTTP and followed its Richmond Run Club link to @richmondrunclub_sf. The separate SF Richmond Mom’s Run Club link goes to a different handle. Mountain Lake Park referred to the September 4, 2025 run."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-d57c6d2b851e",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The public Instagram bio describes a Thursday 7 AM run of around three miles in SF. No dated post or exact holiday start was established.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "run-club-sf",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-11-30",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-dd348171cddd",
@@ -5885,13 +6501,26 @@
             "notes": "Cached copy November 23 of a third-party Instagram mirror: newest posts November 22 (gear post; cheering at Cox Stadium for the 100xMile relay), November 19 (Nov 21 winter kickoff at Sports Basement Presidio) and November 17 (pop-up run that night at MLK/7th Ave). No dated run for November 23–December 20. Secondary mirror."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-b6012d8ede4f",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The organizer's events archive is readable. No individually dated December or early January group workout with a meeting point was established from the archive.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "run365",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-18",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-dd348171cddd",
@@ -6088,13 +6717,26 @@
             "notes": "Opened the public dated card. December 19, 8:30–10 AM PST at the north side of the Ferry Building. Warmup at 8:40, run at 8:45, and 3- or 5-mile options."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-1301000989bf",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The SF Marathon training page describes the training program. The content inspected did not confirm a specific late-December group start.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "running-wylder",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-14",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-8d7aa3455a2b",
@@ -6266,13 +6908,26 @@
             "notes": "Opened the public organizer-hosted registration page, including its rendered relay category in Chromium. December 7, 6 PM Pacific, Pier 70 at 1070 Maryland St. The listing gives team rules and a roughly quarter-mile loop."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-1b17ec640252",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The shop's events archive is readable, but its holiday shopping material does not verify a dated Miles and Coffee outing.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "salty-dogs-club-sf",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-07",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-a7aacde9721d"
@@ -6314,13 +6969,26 @@
             "notes": "Cached copy November 23: 'Every Friday Morning' at Crissy Field East Beach: 6:20am runners meet to stretch, 6:30am runners head out (3.5-mile loop), 7:00 runners return, 7:10 everyone in the bay, 8:00 crowd clears; no membership fees. No holiday, permit or cancellation notice."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-a7aacde9721d",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The organizer describes a free Friday morning cold plunge and coffee meetup. No dated group run was identified.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "san-francisco-frontrunners",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-11-30",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-24",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-ac8616aba46b",
@@ -6517,13 +7185,36 @@
             "notes": "Christmas Day 2026: 'Friday December 25 10:00 AM In front of McLaren Lodge Golden Gate Park'; a run through Golden Gate Park and a casual post-run hang; 3 or 5 miles; 'No Thursday evening run on Christmas Eve'. No cost or sign-up is stated."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Rechecked Christmas morning and recorded the explicitly canceled Christmas Eve run.",
+        "next_steps": "Reopen the Christmas page on December 24 for any change to Friday's McLaren Lodge start.",
+        "source_checks": [
+          {
+            "source_id": "src-cf7533d1bb81",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The regular schedule is readable on ClubExpress. The dated Christmas page and the organizer's HTML module were checked separately for the holiday exception.",
+            "observed_on": "2026-12-17"
+          },
+          {
+            "source_id": "src-fe8235145e94",
+            "method": "page",
+            "notes": "Read the organizer's public Christmas module. It explicitly calls off the Christmas Eve run and confirms the Friday December 25 10 AM run at McLaren Lodge."
+          },
+          {
+            "source_id": "src-6b353bf303e4",
+            "method": "page",
+            "notes": "The public ClubExpress page loaded the Christmas Run module shell. The organizer's linked public HTML module supplied the event text, date, address and cancellation."
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "san-francisco-hash-house-harriers",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-13",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-27",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-713fee82d63c",
@@ -6533,7 +7224,9 @@
       "src-5b67c27e3852",
       "src-9ab3e8c7fd53",
       "src-770d30e6e2cc",
-      "src-62379fedbf66"
+      "src-62379fedbf66",
+      "src-77cf9921e998",
+      "src-70b0308d7128"
     ],
     "notes": "The next-runs page and runs list post each Monday 6:15 PM run with its start. Listings often name only a park, so those stay unconfirmed until a gathering spot is clear.",
     "research_log": [
@@ -6713,13 +7406,46 @@
             "notes": "The individual run page returned HTTP 406. The public runs list was read separately."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Resolved the December 21 start, confirmed the January 1 trail and preserved December 28 as a lead.",
+        "next_steps": "Reopen the public runs list before each trail, especially December 28, and copy the precise location when it replaces TBD.",
+        "source_checks": [
+          {
+            "source_id": "src-713fee82d63c",
+            "method": "unavailable",
+            "notes": "Signed-out public retrieval yielded no usable event content. Malformed JSON-LD; manual inspection needed.",
+            "observed_on": "2026-12-17"
+          },
+          {
+            "source_id": "src-62379fedbf66",
+            "method": "unavailable",
+            "notes": "Direct signed-out request returned HTTP 406 for the individual #2328 detail page. The public runs list provided the dates and the available start locations."
+          },
+          {
+            "source_id": "src-77cf9921e998",
+            "method": "unavailable",
+            "notes": "Direct signed-out request returned HTTP 406 for the individual #2329 detail page. The public runs list provided the dates and the available start locations."
+          },
+          {
+            "source_id": "src-70b0308d7128",
+            "method": "unavailable",
+            "notes": "Direct signed-out request returned HTTP 406 for the individual #2338 detail page. The public runs list provided the dates and the available start locations."
+          },
+          {
+            "source_id": "src-e0d215d8e03e",
+            "method": "page",
+            "notes": "Read the signed-out runs list after the optional event metadata failed to parse. The visible dated rows give #2328 December 21 at 6:15 PM, Aquatic Park at the end of Van Ness, #2329 December 28 at 6:15 PM with start TBD, and #2338 January 1 at 1 PM behind McLaren Lodge."
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "san-francisco-road-runners-club",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-12",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-b656be6788ac",
@@ -6766,7 +7492,11 @@
       "src-49af5d6febc0",
       "src-d57761e44921",
       "src-ee0ec31a56a5",
-      "src-495349f85fee"
+      "src-495349f85fee",
+      "src-aef1ffc35379",
+      "src-686c98ac9ded",
+      "src-303faec857d5",
+      "src-c9afe4f1e283"
     ],
     "notes": "The public ClubExpress calendar and individual event pages list dated runs into early January. Sunday Trails and Strava Art Run meeting details go to members by email, Slack or member login, so those listings stay unconfirmed. Club race entries such as the subsidized Christmas Relays teams appear on the calendar but are race registrations, not club runs. The www.sfrrc.org home page and the sfrrc.clubexpress.com root return HTTP 403 to automated reads.",
     "research_log": [
@@ -7479,13 +8209,45 @@
             "notes": "The individual URL serves the public month calendar rather than its previous December 20 trail details. This does not confirm cancellation."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Added four individually dated January restart workouts from the club calendar.",
+        "next_steps": "Recheck January track, Presidio and tempo cards for workout, waiver or site changes. Check the January 10 trail card for an exact meeting place.",
+        "source_checks": [
+          {
+            "source_id": "src-06b3cf759d4a",
+            "method": "page",
+            "notes": "Read the current public future-events view on December 21. Its first rows are January 5 morning and evening track, followed by January 6 Presidio, January 7 tempo and January 10 trails. It does not list a late-December occurrence."
+          },
+          {
+            "source_id": "src-aef1ffc35379",
+            "method": "page",
+            "notes": "Read the individual January 5 organizer card. It gives 6:30 AM at Kezar Stadium, coached track and an online waiver for nonmembers trying the workout."
+          },
+          {
+            "source_id": "src-686c98ac9ded",
+            "method": "page",
+            "notes": "Read the individual January 5 organizer card. It gives 6:30 PM at Kezar Stadium, coached track and an online waiver for nonmembers trying the workout."
+          },
+          {
+            "source_id": "src-303faec857d5",
+            "method": "page",
+            "notes": "Read the January 6 organizer card at 6 PM at Sports Basement Presidio. The card gives a 5–6 mile group and a separate no-drop three-mile option."
+          },
+          {
+            "source_id": "src-c9afe4f1e283",
+            "method": "page",
+            "notes": "Read the January 7 organizer card. It gives 7–8 PM at the front of the Ferry Building, 3–6 miles and a nonmember waiver."
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "san-francisco-trail-runners",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-23",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "no_current_details",
     "reference_source_ids": [
       "src-394c6c771f9d",
@@ -7544,13 +8306,26 @@
             "notes": "Evidence fetch on November 23: the Meetups list still names 'San Francisco Trail Runners' with no schedule or date. Directory lead only."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-04316e9b0abd",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The Meetup page was readable and contained older dated trail events. It did not verify a December or early January run.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "sf-coffee-club",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-07",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-d193b8af46e6",
@@ -7683,13 +8458,26 @@
             "notes": "Public bio read over HTTP lists five miles, Tuesdays at 6 AM, Flywheel Coffee on Stanyan. This read did not establish a recent dated occurrence or which side of the street runners gather on."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-d193b8af46e6",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The public Instagram bio describes a five-mile Tuesday run at 6 AM from Flywheel Coffee on Stanyan. No individual holiday date was established.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "sf-fun-run",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-09",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-6b9582aed2a2",
@@ -7837,13 +8625,26 @@
             "notes": "Opened the signed-out dated Meetup card and visible title. December 16, 7–9 PM PST at Sully’s Marina Lounge per title. Detailed location remains member-only."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Check the Meetup events list and dated cards for the next host bar. Verify the meeting point and whether it is visible before RSVP.",
+        "source_checks": [
+          {
+            "source_id": "src-bec38e901397",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The Foghorn Taproom page describes the venue and menus. It does not establish a dated SF Fun Run or Run and Chug meetup.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "sf-mission-fun-runs",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-13",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-5d13b2af6805",
@@ -7858,7 +8659,9 @@
       "src-1d6fb6a9c998",
       "src-b35abb1216e2",
       "src-29e207c67c43",
-      "src-f727cce71830"
+      "src-f727cce71830",
+      "src-fee696e4efe2",
+      "src-f9198c987188"
     ],
     "notes": "The organizer posts a dated Meetup card for each Monday 5K. Check the individual card shortly before the run for its bar and any weather update. Occasional pastry runs have separate cards.",
     "research_log": [
@@ -8151,13 +8954,42 @@
             "notes": "Opened the public dated Meetup card. December 18, 7:30–8:30 AM PST, 5K and pastries afterward. The location says somewhere in San Francisco, and the organizer will add the route and start."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Confirmed the December 21 Asiento run and December 18 pastry venue. The January 4 card still needs a meeting point.",
+        "next_steps": "Recheck the January 4 Meetup card by January 3 for the organizing bar's name and street address.",
+        "source_checks": [
+          {
+            "source_id": "src-01eb04eaae3e",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The public Meetup group listed December 21 and January 4 5Ks with meeting point still TBD when fetched. Its December 18 pastry card named Linea Caffe.",
+            "observed_on": "2026-12-17"
+          },
+          {
+            "source_id": "src-fee696e4efe2",
+            "method": "page",
+            "notes": "Read the dated public Meetup card. The original TBD was replaced by Asiento, 2730 21st St. It lists 6:30 PM PST and calls this the final run of 2026."
+          },
+          {
+            "source_id": "src-f9198c987188",
+            "method": "page",
+            "notes": "Read the January 4 public Meetup card. It lists 6:30 PM PST and a 5K, with the venue still marked TBD."
+          },
+          {
+            "source_id": "src-f727cce71830",
+            "method": "page",
+            "notes": "December 16 public Meetup read and December 17 public group snapshot listed Linea Caffe, 3690 18th Street, for December 18 at 7:30 AM PST.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "sf-muslim-running-club",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-23",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "no_current_details",
     "reference_source_ids": [
       "src-7a8fdf27cff2",
@@ -8253,18 +9085,32 @@
             "notes": "Nov 23, 2026 evidence fetch returned HTTP 429; not inspected and not evidence of any change."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-5304469acadb",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The public organizer link page points runners to club updates. No December or January date with a meeting point was established there.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "sf-richmond-mom-s-run-club",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-23",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "no_current_details",
     "reference_source_ids": [
       "src-8d7aa3455a2b",
       "src-d54b5be505a7",
-      "src-200d9817be02"
+      "src-200d9817be02",
+      "src-e973026676fd"
     ],
     "notes": "Only 2025 Running Wylder roundups list this group: Mountain Lake Park playground, 3 miles at 9:30–10 min/mile, on Saturday mornings and one Sunday afternoon. No organizer channel or current run was found through November 23, 2026.",
     "research_log": [
@@ -8342,13 +9188,25 @@
             "notes": "Nov 23, 2026 copy still lists Saturday 08.09 at 7:30 AM and Sunday 08.10 at 3 PM (2025), both at Mountain Lake Park Playground, 3 miles. Historical only."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Searches surfaced historical roundups but no verified current organizer announcement.",
+        "next_steps": "Look for a current Richmond District group or Mountain Lake Park event with an organizer and dated start.",
+        "source_checks": [
+          {
+            "source_id": "src-e973026676fd",
+            "method": "search_result",
+            "notes": "Search result only. The older Running Wylder roundup mentions a three-mile run from Mountain Lake Park Playground. It is a historical lead."
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "slow-runners-club",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-13",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-26",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-069147d43b29",
@@ -8359,7 +9217,9 @@
       "src-35b45bc20794",
       "src-1458cf14fb2f",
       "src-b6af572803e3",
-      "src-0edaffa08f9c"
+      "src-0edaffa08f9c",
+      "src-92689abdc901",
+      "src-a3711be296a8"
     ],
     "notes": "Meetup lists separately dated runs from the southeast Panhandle, with exact meetup and departure instructions. When rain is in the forecast, the organizer posts a decision by 9 AM.",
     "research_log": [
@@ -8519,13 +9379,36 @@
             "notes": "Opened the public dated Meetup page. December 20, 10 AM–noon PST. The body gives the southeast Panhandle near the William McKinley statue, 5K and recommended 10–15 min/mile. The event is scheduled."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Confirmed December 27 and January 3 Sunday runs at the Panhandle.",
+        "next_steps": "Check each Meetup card the day before the Sunday run for a cancellation, coffee plans and any start change.",
+        "source_checks": [
+          {
+            "source_id": "src-3fe0efbd0505",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The public Meetup group linked distinct Panhandle runs on December 27 and January 3. The individual dated cards describe the meeting spot near the McKinley statue.",
+            "observed_on": "2026-12-17"
+          },
+          {
+            "source_id": "src-92689abdc901",
+            "method": "page",
+            "notes": "Read the signed-out Meetup card for December 27, 10 AM–noon PST. It places the 5K start near the McKinley statue and gives a 10:15 AM departure."
+          },
+          {
+            "source_id": "src-a3711be296a8",
+            "method": "page",
+            "notes": "Read the signed-out Meetup card for January 3, 10 AM–noon PST. It places the 5K start near the McKinley statue and gives a 10:15 AM departure."
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "sports-basement-sf-run-club",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-12",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-394c6c771f9d",
@@ -8629,13 +9512,26 @@
             "notes": "Opened the dated Presidio host page in the web reader. December 13, 610 Old Mason St, meet at 9 AM and start running at 9:15. The header still says 11 PM end, and the description calls it a morning run."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-778ca59605a0",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The chain's Eventbrite calendar included a January 2 Rocklin run club listing. That listing is outside San Francisco.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "that-girl-run-club",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-09",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-22",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-7a8fdf27cff2",
@@ -8647,7 +9543,9 @@
       "src-361a1cf850dd",
       "src-3fa029002a2f",
       "src-56a60263d536",
-      "src-02d600a19a1d"
+      "src-02d600a19a1d",
+      "src-04a472a0d1e8",
+      "src-b5514cfc4aa2"
     ],
     "notes": "Use the public SweatPals dated card and its description for the exact Panhandle corner. Date-specific descriptions name Oak and Baker. The club’s Strava event details require sign-in.",
     "research_log": [
@@ -8811,13 +9709,36 @@
             "notes": "Opened the public dated SweatPals card and event data. December 16, 6–7:30 PM PST, Panhandle at Oak and Baker per the body, four miles, all paces and free booking."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Confirmed separate December 23 and 30 Panhandle runs.",
+        "next_steps": "Recheck each dated Sweatpals card for a holiday cancellation or updated Panhandle start before leaving.",
+        "source_checks": [
+          {
+            "source_id": "src-56a60263d536",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The public Sweatpals host page showed Giddy up run on December 23 from 6 to 7:30 PM. The individual pages give more meeting and distance details.",
+            "observed_on": "2026-12-17"
+          },
+          {
+            "source_id": "src-04a472a0d1e8",
+            "method": "page",
+            "notes": "Public Sweatpals card and dated event data show December 23, 6–7:30 PM PST, Oak and Baker, four miles, all paces and free booking."
+          },
+          {
+            "source_id": "src-b5514cfc4aa2",
+            "method": "page",
+            "notes": "Public Sweatpals card and dated event data show December 30, 6–7:30 PM PST, Oak and Baker, four miles, all paces and free booking."
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "track-feels",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-12",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-352370b85fe2",
@@ -8964,17 +9885,31 @@
             "notes": "Opened the public club profile and posts. The upcoming event panel requires an account. The most recent public skip notice still concerns November 22."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-905b60342809",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The public Instagram bio describes a Sunday 8 AM pattern at McLaren Lodge. The bio does not verify holiday dates.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "track-friday-track-club",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-07",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-7a8fdf27cff2",
-      "src-7b4a5f210b1c"
+      "src-7b4a5f210b1c",
+      "src-eda179bbea4a"
     ],
     "notes": "Only directories list Friday 6:45 AM at Kezar; both were unreachable on November 23, 2026 and searches found no organizer channel. The pattern stays flagged. Identity: likely the club requested as Track Friday Run Club; exact identity unconfirmed.",
     "research_log": [
@@ -9057,13 +9992,25 @@
             "notes": "Nov 23, 2026 evidence fetch returned HTTP 429; not inspected and not evidence of any change."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Searches recovered the Kezar directory lead. A dated organizer announcement remains unverified.",
+        "next_steps": "Look for an organizer link from the running festival crew list and verify a dated Kezar workout, particularly any holiday exception.",
+        "source_checks": [
+          {
+            "source_id": "src-eda179bbea4a",
+            "method": "search_result",
+            "notes": "Search result only. The directory snippet repeats a Friday 6:45 AM Kezar pattern. It supplies no verified dated event."
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "unseen-run-club",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-07",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-dd348171cddd",
@@ -9172,13 +10119,26 @@
             "notes": "Read Nov 23, 2026: Unseen Run Club, 'The Bay Area Eclectic Running Collective', Mission, Mon/Sun, no time."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Check the Strava events or Eventbrite calendar for a newly dated SF outing and verify its start before publishing.",
+        "source_checks": [
+          {
+            "source_id": "src-2fbb2e1e24ef",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The organizer's Eventbrite profile is readable. The public listing inspected did not verify a dated holiday meetup.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "washington-square-run-club",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-07",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-394c6c771f9d",
@@ -9248,13 +10208,26 @@
             "notes": "Read Nov 23, 2026: still lists Washington Square Run Club with Instagram @wsrunclub, separate from North Beach Run Club; no schedule."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "The automated retrieval did not verify a dated holiday run.",
+        "next_steps": "Check the club's Instagram or public event card for an exact Washington Square start with a date and time.",
+        "source_checks": [
+          {
+            "source_id": "src-b1a1ab279646",
+            "method": "restricted",
+            "notes": "Signed-out public retrieval yielded no usable event content. Access challenge or sign-in page; manual inspection needed.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "we-run-san-francisco",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-07",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-dd348171cddd",
@@ -9441,13 +10414,26 @@
             "notes": "Nov 23, 2026 fetch returned HTTP 429. Not inspected."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-47c3411ac645",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The public Instagram bio describes Wednesday 6 PM runs, with three- and five-mile routes. No dated holiday update was visible in that profile material.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "we-re-not-really-runners-san-francisco",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-07",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-7a8fdf27cff2",
@@ -9527,13 +10513,26 @@
             "notes": "Nov 23, 2026 evidence fetch returned HTTP 429; not inspected and not evidence of any change."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-416538c32c7c",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The club's city directory provides a place to locate the SF group. A city listing alone did not establish a specific meeting date.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "west-valley-track-club",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-14",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-384f4b9fd907",
@@ -9663,20 +10662,35 @@
             "notes": "Opened the current edition’s public organizer page in the web reader. December 20, 9 AM, all starts, finishes and exchanges at Sunset Circle parking lot, which is closed to parking. The organizer links Haku; its registration flow was not inspected."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "The automated retrieval did not verify a dated holiday run.",
+        "next_steps": "Open the recorded channel in a regular browser and look for an organizer-posted date, local start and meeting point. If the page remains unavailable, look for the club's public RSVP channel.",
+        "source_checks": [
+          {
+            "source_id": "src-76a9e0e90d2f",
+            "method": "unavailable",
+            "notes": "Signed-out public retrieval yielded no usable event content. Source HTTP 403; not evidence of inactivity or deletion.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "island-run-club",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-14",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-23",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-cdd289efe0fc",
       "src-1ebfd7071b9f",
       "src-0d362c009060",
       "src-623ad8410491",
-      "src-ac16242bf789"
+      "src-ac16242bf789",
+      "src-5fa1796ba17c",
+      "src-85c5e43b0ff9"
     ],
     "notes": "Use the Treasure Island host calendar to find each dated event page. The detail page’s displayed local time and address give the meeting information.",
     "research_log": [
@@ -9826,13 +10840,36 @@
             "notes": "Opened the dated host page and checked the public HTML. It gives December 17, 2026, 6:19 PM and the Treasure Island ferry landing. The page text gives local time; the embedded start field is date-only in practice. It lists no distance, end time or registration requirement."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Confirmed separate Christmas Eve and New Year's Eve ferry-landing cards.",
+        "next_steps": "Reopen the host's two dated pages the day before each holiday run for changes to the time or ferry meeting point.",
+        "source_checks": [
+          {
+            "source_id": "src-0d362c009060",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The host's Treasure Island calendar links December 24 and 31 runs at the ferry landing. Its date-only metadata is not a local start time.",
+            "observed_on": "2026-12-17"
+          },
+          {
+            "source_id": "src-5fa1796ba17c",
+            "method": "page",
+            "notes": "Read the public host page for December 24. The visible page gives 6:19 PM local at the Treasure Island Ferry Landing, 2 Avenue of the Palms."
+          },
+          {
+            "source_id": "src-85c5e43b0ff9",
+            "method": "page",
+            "notes": "Read the public host page for December 31. The visible page gives 6:19 PM local at the Treasure Island Ferry Landing, 2 Avenue of the Palms."
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "gr8tr-u-rafiki-run-club",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-23",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "no_current_details",
     "reference_source_ids": [
       "src-14c83682cb64",
@@ -9962,13 +10999,26 @@
             "notes": "Cached copy November 23: 'Event ended', 'Sales ended', Multiple dates, Crane Cove Park, organizer Rafiki Coalition for Health and Wellness."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "The automated retrieval did not verify a dated holiday run.",
+        "next_steps": "Open the next individual organizer calendar card or Eventbrite listing. Check whether the location and RSVP remain public.",
+        "source_checks": [
+          {
+            "source_id": "src-14c83682cb64",
+            "method": "unavailable",
+            "notes": "Signed-out public retrieval yielded no usable event content. Evidence exceeds 60000 characters; needs a focused adapter.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "bio-health-athletic-club",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-12",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-0135e45ba602",
@@ -10054,13 +11104,26 @@
             "notes": "Opened the public Luma card and event data. December 13, 10–11:30 AM PST, Equator Coffees near the art structure at Fort Mason. The description gives 3–5 miles at conversational 9–10 min/mile and optional coffee or the market afterward."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-1bf609474ac1",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The Luma organizer profile identifies the San Francisco and New York community. A San Francisco holiday run was not verified from the public listing inspected.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "w-run-club",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-08",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-22",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-9d0ca0b8fcc6",
@@ -10251,13 +11314,31 @@
             "notes": "Opened the public Eventbrite destination. The page still shows Event ended and Sales ended."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Verified the hotel's December 22 W Run Club listing and its standard afternoon slot.",
+        "next_steps": "Recheck Marriott's rolling event card and the RSVP flow for an occurrence-specific time and date. Avoid borrowing a past Tuesday time.",
+        "source_checks": [
+          {
+            "source_id": "src-9d0ca0b8fcc6",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. Marriott's calendar listed W Run Club at the hotel on December 22. The series URL can change dates, so the individual card and reservation flow need an occurrence check.",
+            "observed_on": "2026-12-17"
+          },
+          {
+            "source_id": "src-bc1fe0ea0ecf",
+            "method": "page",
+            "notes": "Signed-out Marriott hotel page lists the December 22 occurrence at 181 3rd Street and the recurring Tuesday 4:45–5:45 PM slot. The reservation link is for the series."
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "builders-who-run-sf",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-11",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-24",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-0504e950af72",
@@ -10275,7 +11356,9 @@
       "src-5921047eae23",
       "src-484a383b10f9",
       "src-e5beb042fda6",
-      "src-e40a98e3dc48"
+      "src-e40a98e3dc48",
+      "src-6ee0215631c4",
+      "src-554f43f00e79"
     ],
     "notes": "Solo Founders posts the Saturday run cards on Luma. Exact locations are for approved guests. Check the date on the organizer’s card before relying on older links from directories.",
     "research_log": [
@@ -10484,19 +11567,44 @@
             "notes": "Opened the separate public Luma card. It still gives December 19, 9–10 AM PST, Crissy Field 5K, and an address available only to approved guests."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Confirmed December 26 at Crissy Field and January 2 at Golden Gate Park. Luma shares the exact meeting points with approved runners.",
+        "next_steps": "Reopen each Luma card the day before the run to check approval and access to the exact meeting point for that park.",
+        "source_checks": [
+          {
+            "source_id": "src-1fe8c8e3790f",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. Solo Founders' public Luma calendar links distinct Builders Who Run cards for December 26 and January 2 at 9 AM local.",
+            "observed_on": "2026-12-17"
+          },
+          {
+            "source_id": "src-6ee0215631c4",
+            "method": "page",
+            "notes": "Public dated Luma card shows December 26 at 9 AM PST, a conversational 5K at Crissy Field and approval required to see the address."
+          },
+          {
+            "source_id": "src-554f43f00e79",
+            "method": "page",
+            "notes": "Public dated Luma card shows January 2 at 9 AM PST, a conversational 5K at Golden Gate Park and approval required to see the address."
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "pitch-and-run-san-francisco",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-11-24",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-22",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-719b90644785",
       "src-d5d833610168",
       "src-383b33e1f37c",
-      "src-c6ccecd76cfa"
+      "src-c6ccecd76cfa",
+      "src-0c32754e2ac1",
+      "src-078e570801fe"
     ],
     "notes": "SF chapter of Pitch and Run on the global Luma calendar. A November 25 Wednesday-evening run at Willie Mays Plaza, Oracle Park, is listed and needs host approval. A December 2 run is announced but has no event page yet.",
     "research_log": [
@@ -10612,6 +11720,29 @@
             "notes": "Evidence fetch on November 23: the November 18 event (embedded data 2026-11-18T18:30-08:00) is a past event whose body still says 'JOIN OUR NEXT RUN 11/11' and 'Wednesday, 11/04'. Historical."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Confirmed the December 23 and 30 event cards. The December 30 itinerary still needs confirmation.",
+        "next_steps": "Check the December 23 waitlist and ask the organizer's December 30 card to confirm its own itinerary and bag drop before relying on those details.",
+        "source_checks": [
+          {
+            "source_id": "src-d5d833610168",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The Luma calendar contained separate December 23 and December 30 cards, both at 6:30 PM local at Willie Mays Gate.",
+            "observed_on": "2026-12-17"
+          },
+          {
+            "source_id": "src-0c32754e2ac1",
+            "method": "page",
+            "notes": "Public dated Luma card and embedded event data agree on December 23 at 6:30 PM PST. The card lists a 6:20 PM bag drop across the street and waitlist registration."
+          },
+          {
+            "source_id": "src-078e570801fe",
+            "method": "page",
+            "notes": "The signed-out card and organizer calendar give December 30 at 6:30 PM PST, Willie Mays Gate and host approval. The body still mentions December 2 and 9."
+          }
+        ]
       }
     ]
   },
@@ -10623,7 +11754,10 @@
       "src-00b7d81eb885",
       "src-56afcc5f1323",
       "src-13e9ee59507b",
-      "src-aee6624ee15a"
+      "src-aee6624ee15a",
+      "src-e20cb81dbedf",
+      "src-36fb31efa98f",
+      "src-8b82397edb80"
     ],
     "research_log": [
       {
@@ -10662,10 +11796,38 @@
             "notes": "The National Park Service places Tennessee Valley in the Marin Headlands and identifies the parking area as the start of the trail to the beach."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Confirmed the December 22, 24 and 31 Tennessee Valley starts on individual Meetup cards.",
+        "next_steps": "Check each Meetup card the day before departure for holiday or trail closures and remind new runners to bring a light if the organizer still requests it.",
+        "source_checks": [
+          {
+            "source_id": "src-3547387e2daf",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The public Meetup group links dated December 22, 24 and 31 trail runs. The individual cards were read for local time, place and routes.",
+            "observed_on": "2026-12-17"
+          },
+          {
+            "source_id": "src-e20cb81dbedf",
+            "method": "page",
+            "notes": "Signed-out individual Meetup card for December 22 lists 6–7 PM PST at the Tennessee Valley trailhead. The dated card agrees with the public group listing after UTC conversion. The beach out-and-back is 3.5 miles."
+          },
+          {
+            "source_id": "src-36fb31efa98f",
+            "method": "page",
+            "notes": "Signed-out individual Meetup card for December 24 lists 6–7 PM PST at the Tennessee Valley trailhead. The dated card agrees with the public group listing after UTC conversion. Separate 3–4 and 5–6 mile options are listed."
+          },
+          {
+            "source_id": "src-8b82397edb80",
+            "method": "page",
+            "notes": "Signed-out individual Meetup card for December 31 lists 6–7 PM PST at the Tennessee Valley trailhead. The dated card agrees with the public group listing after UTC conversion. Separate 3–4 and 5–6 mile options are listed."
+          }
+        ]
       }
     ],
-    "checked_on": "2026-11-23",
-    "review_due": "2026-11-24",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-22",
     "result": "dated_event_found",
     "notes": "The organizer posts individual Meetup events for its two Tennessee Valley groups. Tuesday and Thursday have different places to gather at the trailhead."
   },
@@ -10710,10 +11872,22 @@
             "notes": "The race organizer confirms Saturday, November 28, 2026 at Old Mill Park, establishing the edition referenced by the shop."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Recorded the December 26 cancellation and the January 2 Altra trail run.",
+        "next_steps": "Recheck the store calendar before December 26 for the skipped Saturday and before January 2 for the Altra run's routes.",
+        "source_checks": [
+          {
+            "source_id": "src-013ae37e5fe7",
+            "method": "page",
+            "notes": "Read the store events page. It explicitly says no Saturday group trail run December 26 and lists the Altra group run January 2 at 8 AM. Its Saturday section names the store as the usual start."
+          }
+        ]
       }
     ],
-    "checked_on": "2026-11-23",
-    "review_due": "2026-11-27",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-25",
     "result": "dated_event_found",
     "notes": "The store’s events page distinguishes its Saturday group from independent community runs. Its older site also describes a third-Sunday easy run, which still needs a current listing."
   },
@@ -10764,10 +11938,23 @@
             "notes": "The newest newsletter linked in the public archive is dated August 17, 2026, with no November edition to settle the holiday start."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Check the current monthly calendar and weekly-runs page for winter exceptions and exact trailhead starts.",
+        "source_checks": [
+          {
+            "source_id": "src-ba51ada2b4e0",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The public calendar list included early-2026 programs. It did not verify a current holiday group run when inspected.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ],
-    "checked_on": "2026-11-23",
-    "review_due": "2026-11-25",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "notes": "The club announces a separate, noncompetitive Thanksgiving morning run of 5–6.5 miles at Ross Commons. It gives no start time. The Sunday group’s time does not establish the holiday start."
   },
@@ -10852,10 +12039,23 @@
             "notes": "Opened the organizer’s dated page in the web reader. December 9, 6:15–7:30 PM, coached track at Kezar, GGTC member registration, workout TBD."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Open the dated [Run] entries on the club calendar for the Kezar meetup point and whether a coach will be present.",
+        "source_checks": [
+          {
+            "source_id": "src-b9761c25e900",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The calendar includes informal Kezar track sessions in December beside separately named swim and cycling events. The individual run cards need a workout and access check.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ],
-    "checked_on": "2026-11-30",
-    "review_due": "2026-12-07",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "dated_event_found",
     "notes": "Golden Gate Triathlon Club holds its own track sessions at Kezar Stadium. Its member registration is separate from Golden Gate Running Club's Wednesday workout at the same venue."
   },
@@ -10882,17 +12082,30 @@
             "notes": "The public event and its structured dates agree on December 1, 2026, 7–8:30 AM Pacific. The organizer specifies a four-mile run leaving Blue Bottle at 7:07 AM, with coffee afterward and no bag drop for this event. Registration is free and open to nonmembers."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-50358e93c5b1",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The Luma page describes Founders House and the community's programming. The public calendar check did not establish a new dated SF run.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ],
-    "checked_on": "2026-11-23",
-    "review_due": "2026-11-30",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "dated_event_found",
     "notes": "Founders Common hosts this Ferry Building run. Founders Running Club and Builders who Run SF have separate organizers and meeting places."
   },
   {
     "club_id": "san-francisco-triathlon-club",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-01",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-acc1fb63eab4",
@@ -10928,13 +12141,26 @@
             "notes": "Weekly schedule lists the evening track workout with Coach JD and a Sunday morning social group run (no time or place); $145 per year, joined on Heylo."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-acc1fb63eab4",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The club site describes year-round swim, bike and run programming. The reviewed page did not establish a dated holiday track session.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "hybrd-workout-club-sf",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-07",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-9c2a72559240",
@@ -10958,13 +12184,26 @@
             "notes": "Article dated May 29, 2026: 'a free outdoor fitness community that gathers every Monday morning at the Marina Green Fitness Court'; starts 6:45 AM; a typical Monday includes 'a 400-meter run to the traffic light and back' then strength circuits (squats, jump lunges, ring rows, pushups), often HYROX-style."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "The recorded channel still needs a manual access check.",
+        "next_steps": "Check the organizer's public profile in a browser for a dated SF run and verify whether event details require account access.",
+        "source_checks": [
+          {
+            "source_id": "src-9c2a72559240",
+            "method": "not_checked",
+            "notes": "The public refresher skipped this source because its recorded access is restricted. No page was fetched in this check.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "kezar-track-club",
-    "checked_on": "2026-12-07",
-    "review_due": "2026-12-13",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-26",
     "result": "dated_event_found",
     "reference_source_ids": [
       "src-5ab43569d4c9",
@@ -10973,7 +12212,9 @@
       "src-715007c8f381",
       "src-5ec8ef1ec23c",
       "src-82bffdedc042",
-      "src-9e566d00d09e"
+      "src-9e566d00d09e",
+      "src-391980223466",
+      "src-11b478a8b353"
     ],
     "notes": "Found November 23, 2026 while looking for San Francisco groups that combine running with other training. The host's own SweatPals listing and Instagram bio give a free Sunday 10 AM workout at Kezar Stadium; SweatPals lists 120 minutes while the bio says 10–11 AM, so no end time is recorded. The group has no website. It is unrelated to the clubs that hold weekday sessions at Kezar.",
     "research_log": [
@@ -11035,13 +12276,36 @@
             "notes": "Opened the public dated SweatPals page and its event data. December 20, 10 AM PST, 670 Kezar Dr, scheduled. The booking page gives a noon end; the prior Instagram check gives a different duration."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Confirmed the December 27 and January 3 Kezar workouts.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-5ab43569d4c9",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The public Sweatpals host page showed the December 20 Kezar workout when fetched. Later date-specific cards were checked separately.",
+            "observed_on": "2026-12-17"
+          },
+          {
+            "source_id": "src-391980223466",
+            "method": "page",
+            "notes": "Read the public Sweatpals listing and dated event data for December 27, 10 AM–noon PST. Free Kezar workout with running and functional exercises."
+          },
+          {
+            "source_id": "src-11b478a8b353",
+            "method": "page",
+            "notes": "Read the public Sweatpals listing and dated event data for January 3, 10 AM–noon PST. Free Kezar workout with running and functional exercises."
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "san-francisco-track-and-field-club",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-07",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-0eef591ba675",
@@ -11077,13 +12341,26 @@
             "notes": "Public topic list: 'Season Updates, Bring-a-Friend Practice & Gay Games Planning' (Feb 19, no year shown), 'First practice of the season this Sunday!' (Jan 6, no year shown), '2025 End of Year Celebration' (11/18/25)."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "Checked the public channel for dated holiday runs and updates.",
+        "next_steps": "Reopen the organizer's event channel at the next weekly review and confirm the date, local time, start and RSVP on an individual listing.",
+        "source_checks": [
+          {
+            "source_id": "src-55e3a3647939",
+            "method": "page",
+            "notes": "Signed-out public HTTP read. The public Google Groups index contains older club posts. The 2025 New Year message does not establish the winter 2026–27 program.",
+            "observed_on": "2026-12-17"
+          }
+        ]
       }
     ]
   },
   {
     "club_id": "arab-run-club-sf",
-    "checked_on": "2026-11-23",
-    "review_due": "2026-12-01",
+    "checked_on": "2026-12-21",
+    "review_due": "2026-12-28",
     "result": "pattern_found",
     "reference_source_ids": [
       "src-868a4169e15d",
@@ -11117,6 +12394,19 @@
             "source_id": "src-2e3238431269",
             "method": "page",
             "notes": "Run 49, Saturday November 21, 2026, 10 AM, Golden Gate Park (9th Ave baseball fields): '10 AM meet time', 'beginner friendly', 5 km 'walking is also encouraged', coffee and food after; free."
+          }
+        ]
+      },
+      {
+        "checked_on": "2026-12-21",
+        "summary": "The automated retrieval did not verify a dated holiday run.",
+        "next_steps": "Open the recorded channel in a regular browser and look for an organizer-posted date, local start and meeting point. If the page remains unavailable, look for the club's public RSVP channel.",
+        "source_checks": [
+          {
+            "source_id": "src-c843116e2fb4",
+            "method": "unavailable",
+            "notes": "Signed-out public retrieval yielded no usable event content. Insufficient public page text; may require browser or sign-in.",
+            "observed_on": "2026-12-17"
           }
         ]
       }

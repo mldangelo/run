@@ -1952,9 +1952,9 @@
     "additional_sources": [
       "https://www.active.com/san-francisco-ca/running/distance-running-races/stern-grove-4-mile-2026-109617641"
     ],
-    "checked_on": "2026-11-23",
+    "checked_on": "2026-12-21",
     "notes": "DSE’s pages give two start spots, 33rd Avenue at Wawona or the mini-park at 34th Avenue and Wawona, so check the exact start. Entry fees also differ between DSE’s pages.",
-    "research_notes": "DSE’s event page gives 33rd Avenue and Wawona Street, and its course description returns runners to the ‘33rd Ave’ start, but DSE’s Active listing, linked from that page, says the race starts and finishes at the mini-park at 34th Avenue and Wawona. The only linked course map is from 2014. Confirm the exact start. The event page’s fees ($5 for non-members, $3 for members) also differ from DSE’s schedule ($5 for members, $10 for non-members). November 23 web reads of the DSE event page, DSE’s schedule and the Active listing reconfirm Sunday, December 27, 2026 at 9:00 AM and found no change to either conflict; the event page’s second loop begins at 34th Avenue and Wawona. Open question for the organizer (contact from its own site, November 8, 2026: DSE contact (https://dserunners.com/contact-us/)): Is the start at Wawona and 33rd Avenue, or at the mini-park at 34th Avenue?",
+    "research_notes": "DSE’s event page gives 33rd Avenue and Wawona Street, and its course description returns runners to the ‘33rd Ave’ start, but DSE’s Active listing, linked from that page, says the race starts and finishes at the mini-park at 34th Avenue and Wawona. The only linked course map is from 2014. Confirm the exact start. The event page’s fees ($5 for non-members, $3 for members) also differ from DSE’s schedule ($5 for members, $10 for non-members). November 23 web reads of the DSE event page, DSE’s schedule and the Active listing reconfirm Sunday, December 27, 2026 at 9:00 AM and found no change to either conflict; the event page’s second loop begins at 34th Avenue and Wawona. Open question for the organizer (contact from its own site, November 8, 2026: DSE contact (https://dserunners.com/contact-us/)): Is the start at Wawona and 33rd Avenue, or at the mini-park at 34th Avenue? December 21: The DSE page still gives a 9 AM local start at 33rd and Wawona. The linked Active listing still gives 34th and Wawona at 9 AM PST. The meeting-point and fee review flags remain unresolved.",
     "status": "scheduled",
     "needs_review": true,
     "registration": {
@@ -2248,6 +2248,41 @@
       "notes": "Online entry was open when checked. RunSignup lists a January 2 deadline of 11:59 PM, but the organizer says online entry ends at 10 AM on race day and on-site entry opens at 8:30 AM. Confirm the deadline with the organizer.",
       "evidence_notes": "November 23 web read. RunSignup's Event Info page shows Sign Up for the 5K, 10K and kids 1K; the adult periods end November 29 and December 14 (price tiers) and the final period ends January 2, 2027, 11:59pm PST; the kids 1K reads 'Registration ends January 2, 2027 at 11:59pm PST'. wsjkrun.org says 'On-line registration remains open to 10 AM on Jan 2 raceday' and 'On-site registration opens at 8:30 AM', and its event-schedule page also lists race-day registration at 8:30 AM. closes_at stays omitted because of this conflict. No sellout notice on either site."
     }
+  },
+  {
+    "id": "dse-polo-field-5k-kids-run-2027",
+    "title": "DSE Polo Field 5K & Kids Run",
+    "date": "2027-01-03",
+    "end_date": null,
+    "city": "San Francisco",
+    "area": "sf",
+    "location": "South side of the Polo Field, Middle Drive West and Metson Road, Golden Gate Park",
+    "notes": "The roughly half-mile kids run starts after the 5K finishes, near the 5K start.",
+    "research_notes": "December 21 public DSE schedule and dated event page give January 3, 2027 and 9 AM in San Francisco. The visible local schedule is clear. The page's machine timestamp labels its wall clock with +00:00. The organizer gives no fixed kids-run start time.",
+    "status": "scheduled",
+    "needs_review": false,
+    "club_ids": [
+      "dolphin-south-end-runners"
+    ],
+    "distances": [
+      {
+        "name": "5K",
+        "category": "5k",
+        "start_time": "09:00",
+        "location": null
+      },
+      {
+        "name": "Kids run (about 0.5 mile)",
+        "category": "other",
+        "start_time": null,
+        "location": null
+      }
+    ],
+    "source_url": "https://dserunners.com/event/polo-field-5k-kids-run-5/?instance_id=4068",
+    "additional_sources": [
+      "https://dserunners.com/race-schedule/"
+    ],
+    "checked_on": "2026-12-21"
   },
   {
     "id": "hot-chocolate-sf-2027",
