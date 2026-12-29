@@ -8672,5 +8672,41 @@
       "src-870f1f73d8fb",
       "src-2a7f7b4e00b1"
     ]
+  },
+  {
+    "id": "evt-1d3e5f3acd9a",
+    "club_id": "excelsior-running-club",
+    "title": "Dawn Patrol",
+    "starts_at_local": "2026-12-29T05:45",
+    "status": "published",
+    "location": "Conservatory of Flowers, John F Kennedy Drive, Golden Gate Park, San Francisco",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Golden Gate Park / Panhandle",
+      "directions_query": "Conservatory of Flowers, Golden Gate Park, San Francisco"
+    },
+    "research_notes": "The rolling Strava event header showed Tuesday, December 29 at 5:45 AM and John F Kennedy Drive on December 28. The organizer's schedule specifies the Conservatory of Flowers and the usual route length, pace and first-run access.",
+    "run_details": {
+      "distances": [
+        {
+          "label": "7–10 miles",
+          "min_miles": 7,
+          "max_miles": 10
+        }
+      ],
+      "pace": "Conversational, all paces welcome",
+      "no_drop": true,
+      "rsvp": "No RSVP required for a first run",
+      "access": "No membership required for a first run",
+      "meeting_point": "listed",
+      "participation": "open"
+    },
+    "notes": "",
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-9500b32b2616",
+    "checked_on": "2026-12-28",
+    "additional_source_ids": [
+      "src-ce8cd3d46e92"
+    ]
   }
 ]

@@ -5535,5 +5535,15 @@
       "updates"
     ],
     "access": "restricted"
+  },
+  {
+    "id": "src-9276af908135",
+    "url": "https://www.strava.com/clubs/1119448/group_events/3401299954355943418",
+    "authority": "club",
+    "roles": [
+      "event",
+      "schedule"
+    ],
+    "access": "login_for_events"
   }
 ]
