@@ -2262,6 +2262,23 @@
             "notes": "The December 23 caption is a holiday-party recap with a year-end farewell. It gives no date-specific Dawn Patrol cancellation or confirmation."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "summary": "The direct Dawn Patrol Strava event confirms the Tuesday, December 29 run at 5:45 AM. The club's schedule identifies the Conservatory of Flowers as the start.",
+        "next_steps": "Recheck the individual Strava event before departure. Its series link advances to the next Tuesday occurrence, so preserve this check and verify later dates separately.",
+        "source_checks": [
+          {
+            "source_id": "src-9500b32b2616",
+            "method": "page",
+            "notes": "Read the individual public event header in signed-out Chrome. It displays Dec 29, Tuesday, 5:45 AM, and a meetup on John F Kennedy Drive, San Francisco. The route and discussion require sign-in."
+          },
+          {
+            "source_id": "src-ce8cd3d46e92",
+            "method": "page",
+            "notes": "The organizer's schedule page specifies the Conservatory of Flowers on JFK Drive, a 7–10 mile conversational no-drop run, and no signup or membership for first-timers. The dated Strava card supplies the occurrence."
+          }
+        ]
       }
     ]
   },
@@ -3962,7 +3979,8 @@
       "src-18e05bf076cb",
       "src-81933c2521ef",
       "src-817361a1d5e9",
-      "src-2a7675fdc26f"
+      "src-2a7675fdc26f",
+      "src-9276af908135"
     ],
     "notes": "The club site lists its weekly schedule and links individual Luma cards for Saturday runs and special events. Instagram and the member community carry holiday and day-of changes.",
     "research_log": [
@@ -4231,6 +4249,23 @@
             "source_id": "src-2a7675fdc26f",
             "method": "page",
             "notes": "The dated row appears alongside repeated Tuesday dates on a club page that says the organizer does not run it."
+          }
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "summary": "A direct organizer Strava event verifies a Thursday evening session, while the December 29 Tuesday morning run still lacks a dated organizer confirmation.",
+        "next_steps": "Locate the direct Tuesday event through the organizer's signed-in Strava club event list, or check for a dated organizer update in the member community.",
+        "source_checks": [
+          {
+            "source_id": "src-9276af908135",
+            "method": "page",
+            "notes": "The direct organizer event header loaded in signed-out Chrome and showed Dec 31, Thursday, 5:30 PM, for its Marina evening series. Route and discussion are gated. The linked club page at club number 1119448 requires sign-in to see upcoming event details."
+          },
+          {
+            "source_id": "src-3f0dbfafa49f",
+            "method": "page",
+            "notes": "The public organizer page lists the regular Tuesday 7 AM Marina morning run and routes holiday changes to Instagram and the members' community. No December 29 instance appears on the page."
           }
         ]
       }
