@@ -2282,7 +2282,7 @@
     "additional_sources": [
       "https://dserunners.com/race-schedule/"
     ],
-    "checked_on": "2026-12-21"
+    "checked_on": "2026-12-28"
   },
   {
     "id": "hot-chocolate-sf-2027",
@@ -2327,6 +2327,35 @@
       "notes": "We could not confirm whether entries are still available. Use the organizer's sign-up link to check availability for your distance.",
       "evidence_notes": "November 23 web read of the organizer page. Its 'sign up now' buttons link to a Let's Do This checkout (eventId 268572), which returned HTTP 403 to the web reader, as did the Let's Do This event page found by search. The page shows promotional banners (a code-based Black Friday offer; 'Register by Sunday, November 22nd' before a price increase) and a December 13, 2026 packet-mailing deadline; none of these establishes availability, a sellout or a registration deadline. No sellout notice. The page's meta description still says January 11, 2026, but its header and event details give January 10, 2027."
     }
+  },
+  {
+    "id": "dse-lake-merced-single-loop-2027",
+    "title": "DSE Lake Merced Single Loop 4.5M",
+    "date": "2027-01-10",
+    "end_date": null,
+    "city": "San Francisco",
+    "area": "sf",
+    "location": "North Lake Merced parking lot at the south end of Sunset Boulevard, San Francisco",
+    "notes": "A clockwise loop around Lake Merced on the pedestrian path.",
+    "research_notes": "The individual DSE page and club race calendar agree on January 10, 9 AM local. The starting point is the north parking lot at the end of Sunset Boulevard.",
+    "status": "scheduled",
+    "needs_review": false,
+    "club_ids": [
+      "dolphin-south-end-runners"
+    ],
+    "distances": [
+      {
+        "name": "4.5 miles",
+        "category": "other",
+        "start_time": "09:00",
+        "location": null
+      }
+    ],
+    "source_url": "https://dserunners.com/event/lake-merced-single-loop-4-5m-6/?instance_id=4070",
+    "additional_sources": [
+      "https://dserunners.com/race-schedule/"
+    ],
+    "checked_on": "2026-12-28"
   },
   {
     "id": "mlk-freedom-2027",

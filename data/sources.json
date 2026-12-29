@@ -5097,5 +5097,357 @@
       "directory"
     ],
     "access": "public"
+  },
+  {
+    "id": "src-fb499a488081",
+    "url": "https://dserunners.com/event/lake-merced-single-loop-4-5m-6/?instance_id=4070",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-cbf34486ce82",
+    "url": "https://www.heylo.com/event/1a500755-80b6-4f32-82f0-482e86c70122",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-9868a5f34227",
+    "url": "https://www.meetup.com/founders-running-club/events/317785289/",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-066bac3ff417",
+    "url": "https://luma.com/founders-hv6z",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-2a4087c8b18c",
+    "url": "https://www.meetup.com/founders-running-club/events/317836804/",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-025776197358",
+    "url": "https://www.heylo.com/event/-P9O-psGmxbMTYj42Ow4",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-7098fea9a8f9",
+    "url": "https://www.heylo.com/event/-P7etyFZ9UZoSRamSM4Y",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-8f3874bf6602",
+    "url": "https://www.heylo.com/event/-P9z0CYxUrsnNG794fYr",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-f79c1018b70c",
+    "url": "https://www.heylo.com/event/b5cd78f2-db90-4786-bd90-30f8debe59ac",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-1b28bca9c7be",
+    "url": "https://www.heylo.com/event/-P8qDaCdF0dDbRdLWCxh",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-a0483bfcad3f",
+    "url": "https://www.heylo.com/event/1f678f72-d161-4c62-a1a1-7b5b2aeb0e52",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-c17f0de0c90d",
+    "url": "https://www.heylo.com/event/190d10fa-a415-4f7e-b9ec-afd56af55059",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-1d9f7263eb3c",
+    "url": "https://www.sfh3.com/runs/6703",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-72ef25ab80cd",
+    "url": "https://www.sfh3.com/runs/6704",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-a9bec4c2e1db",
+    "url": "https://www.sfrrc.org/",
+    "authority": "club",
+    "roles": [
+      "updates",
+      "calendar"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-65d97182d73b",
+    "url": "https://www.sfrrc.org/events",
+    "authority": "club",
+    "roles": [
+      "calendar"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-c6bb78553f2a",
+    "url": "https://www.sfrrc.org/event-details/last-day-of-sfrrc-winter-break",
+    "authority": "club",
+    "roles": [
+      "updates"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-97ecddada3b6",
+    "url": "https://sfrrc.clubexpress.com/content.aspx?action=cira&club_id=798031&page_id=4001&sif=0&vm=Future",
+    "authority": "club",
+    "roles": [
+      "calendar"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-7187e00aa787",
+    "url": "https://sfrrc.clubexpress.com/content.aspx?club_id=798031&item_id=3151157&page_id=4002",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-6bcd7f968b91",
+    "url": "https://sfrrc.clubexpress.com/content.aspx?club_id=798031&item_id=3151209&page_id=4002",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-6b1bd580feac",
+    "url": "https://sfrrc.clubexpress.com/content.aspx?club_id=798031&item_id=3151261&page_id=4002",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-69eb33b4fa8e",
+    "url": "https://sfrrc.clubexpress.com/content.aspx?club_id=798031&item_id=3151313&page_id=4002",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-5da784e9b1f4",
+    "url": "https://www.sfrrc.org/event-details/saturday-club-run-marina-green-triangle",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-9b6caf5283fe",
+    "url": "https://sfrrc.clubexpress.com/content.aspx?club_id=798031&item_id=3151363&page_id=4002",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-e53d0bb79f34",
+    "url": "https://www.sfrrc.org/event-details/sunday-trails",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-2a00d8062d14",
+    "url": "https://www.sfrrc.org/event-details/track-tuesday-morning",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-dcb98a8033fe",
+    "url": "https://www.meetup.com/sf-fun-run/events/",
+    "authority": "club",
+    "roles": [
+      "updates"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-236d64d57b06",
+    "url": "https://www.meetup.com/missionfunruns/events/317927686/",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-62de838746a9",
+    "url": "https://runningwylder.co/blogs/run-club-roundup/run-club-roundup-04-07-04-13",
+    "authority": "secondary",
+    "roles": [
+      "directory"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-ce91677a3344",
+    "url": "https://www.meetup.com/slowrunnerssf/events/317894112/",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-34b9f3775754",
+    "url": "https://sweatpals.com/event/giddy-up-run/2027-01-06",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-ded84b3a13c1",
+    "url": "https://luma.com/zmq82xok",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-03b3977c484f",
+    "url": "https://luma.com/6wj0gssg",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-399225ae1d32",
+    "url": "https://ggtc.org/calendar?CalendarViewType=1&EventListViewMode=2&EventViewMode=1&SelectedDate=1%2F4%2F2027",
+    "authority": "club",
+    "roles": [
+      "calendar"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-c210764ec6fe",
+    "url": "https://ggtc.org/event-6918869",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-0d8c4d7ac399",
+    "url": "https://ggtc.org/event-6973697",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-98027338fee9",
+    "url": "https://ggtc.org/event-6973698",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-b2f83abee2e0",
+    "url": "https://ggtc.org/event-6973700",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-0d722249b9e0",
+    "url": "https://sweatpals.com/event/stadium-workout/2027-01-10",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
   }
 ]
