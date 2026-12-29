@@ -868,6 +868,36 @@
     ]
   },
   {
+    "club_id": "berkeley-running-club",
+    "checked_on": "2026-12-28",
+    "review_due": "2027-01-04",
+    "result": "dated_event_found",
+    "reference_source_ids": [
+      "src-b31f607f2f53",
+      "src-100b4d4797c6"
+    ],
+    "notes": "Berkeley-based club. The organizer posts dated runs on Meetup. Its Berkeley Marina start is in the East Bay.",
+    "research_log": [
+      {
+        "checked_on": "2026-12-28",
+        "summary": "The organizer has a dated Tuesday morning run at Berkeley Marina on December 29, with an optional earlier start.",
+        "next_steps": "Reopen the individual Meetup event for changes before the run. Use the group's event list to verify later dates and distinguish the separate Tilden trail runs.",
+        "source_checks": [
+          {
+            "source_id": "src-b31f607f2f53",
+            "method": "page",
+            "notes": "Public organizer Meetup group page lists the December 29 morning run at Berkeley Marina and separate evening trail runs."
+          },
+          {
+            "source_id": "src-100b4d4797c6",
+            "method": "page",
+            "notes": "Public organizer event gives December 29, 7–8 AM PST, a 6:30 AM early start, and the gravel lot across from the hotel entrance. It lists route options from 2 to 8 miles and welcomes walkers."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "club_id": "black-girls-run-san-francisco-bay-area",
     "checked_on": "2026-12-28",
     "review_due": "2027-01-04",
@@ -2062,7 +2092,9 @@
       "src-9500b32b2616",
       "src-246c1829d8bd",
       "src-8fce738bd5d0",
-      "src-7f327a80a403"
+      "src-7f327a80a403",
+      "src-bcc530f87e25",
+      "src-1a39592a8beb"
     ],
     "notes": "The schedule page lists Tuesday/Friday 5:45 AM Dawn Patrol at the Conservatory of Flowers and Wednesday 6 PM track at the Kezar south-side press box; first-timers need no signup. Weekend long runs are set on Discord. The club's Strava series pages show each series' next date, time and meet-up spot without signing in, but only the next occurrence; descriptions, the club page's event list and Discord need sign-in.",
     "research_log": [
@@ -2201,6 +2233,33 @@
             "source_id": "src-7f327a80a403",
             "method": "unavailable",
             "notes": "Signed-out public request yielded no usable schedule details. Insufficient public page text; may require browser or sign-in."
+          }
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "summary": "Dawn Patrol is on the standing Tuesday schedule. The organizer's holiday post and signed-out Strava page do not establish a December 29 occurrence.",
+        "next_steps": "Open a dated Dawn Patrol card in the club’s Strava or check the organizer's Discord announcement before publishing a holiday-week outing.",
+        "source_checks": [
+          {
+            "source_id": "src-ce8cd3d46e92",
+            "method": "page",
+            "notes": "The organizer’s public weekly schedule gives Tuesday and Friday at 5:45 AM at the Conservatory of Flowers and directs readers to Strava for individual runs."
+          },
+          {
+            "source_id": "src-f4cf9330c7e4",
+            "method": "restricted",
+            "notes": "The signed-out verified club page marks the group private and does not expose its dated events."
+          },
+          {
+            "source_id": "src-bcc530f87e25",
+            "method": "page",
+            "notes": "Read the organizer Instagram in signed-in Chrome after following the club’s linked Linktree. No December 29 Dawn Patrol announcement was visible in the recent posts."
+          },
+          {
+            "source_id": "src-1a39592a8beb",
+            "method": "page",
+            "notes": "The December 23 caption is a holiday-party recap with a year-end farewell. It gives no date-specific Dawn Patrol cancellation or confirmation."
           }
         ]
       }
@@ -3900,7 +3959,10 @@
       "src-5d2d5d226c85",
       "src-2409b212bf53",
       "src-bf51d0a4c2e9",
-      "src-18e05bf076cb"
+      "src-18e05bf076cb",
+      "src-81933c2521ef",
+      "src-817361a1d5e9",
+      "src-2a7675fdc26f"
     ],
     "notes": "The club site lists its weekly schedule and links individual Luma cards for Saturday runs and special events. Instagram and the member community carry holiday and day-of changes.",
     "research_log": [
@@ -4132,6 +4194,43 @@
             "source_id": "src-3f0dbfafa49f",
             "method": "page",
             "notes": "Signed-out public page read. The club posts a weekly run grid. The dated January 10 BodyRok listing is a studio event rather than a group run."
+          }
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "summary": "The regular 7 AM Tuesday run appears in a third-party calendar for December 29. The club's visible updates do not verify the holiday-week date.",
+        "next_steps": "Check a current organizer Strava event in a signed-in session or an Instagram update for the specific date before publishing it.",
+        "source_checks": [
+          {
+            "source_id": "src-3f0dbfafa49f",
+            "method": "page",
+            "notes": "The public organizer grid lists Tuesday at 7 AM at the Philz Coffee Truck and directs runners to Instagram or the member community for holiday changes."
+          },
+          {
+            "source_id": "src-675f63066257",
+            "method": "page",
+            "notes": "Read the club profile and recent posts in signed-in Chrome. The bio gives the weekly 7 AM start. The latest non-pinned post visible was from December 13, and opening the current story URL returned to the profile. No December 29 confirmation was visible."
+          },
+          {
+            "source_id": "src-2409b212bf53",
+            "method": "page",
+            "notes": "Opened the organizer calendar linked in the Instagram bio. The visible calendar has no December 29 entry or listing for the regular Tuesday group."
+          },
+          {
+            "source_id": "src-81933c2521ef",
+            "method": "restricted",
+            "notes": "Followed the Instagram bio’s Strava link in Chrome. The public club profile loads, but the upcoming event details are gated behind login."
+          },
+          {
+            "source_id": "src-817361a1d5e9",
+            "method": "page",
+            "notes": "The public ODDS Running detail repeats the 7 AM Tuesday start and Philz Coffee Truck address for December 29."
+          },
+          {
+            "source_id": "src-2a7675fdc26f",
+            "method": "page",
+            "notes": "The dated row appears alongside repeated Tuesday dates on a club page that says the organizer does not run it."
           }
         ]
       }
@@ -5549,7 +5648,8 @@
       "src-b294ba6dfc95",
       "src-71e674d3232a",
       "src-025776197358",
-      "src-7098fea9a8f9"
+      "src-7098fea9a8f9",
+      "src-fc34c6ff2522"
     ],
     "notes": "Free 6:29 AM workouts: Tuesday track at Kezar, Wednesday bodyweight at Dolores Park, and Friday hills at rotating places posted on Heylo or Instagram. A dated December 6 holiday 5K fun run and party is listed at The Sycamore in the Mission.",
     "research_log": [
@@ -5706,6 +5806,28 @@
             "source_id": "src-7098fea9a8f9",
             "method": "page",
             "notes": "The signed-out event describes a month-long self-guided December exercise challenge without a meetup site. It is not a dated group run."
+          }
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "summary": "The organizer announced a winter break covering the December 29 Kezar track workout. The group plans to return the week of January 4.",
+        "next_steps": "Look for a dated Tuesday track listing after the break and verify its start in Heylo or on Instagram.",
+        "source_checks": [
+          {
+            "source_id": "src-fc34c6ff2522",
+            "method": "page",
+            "notes": "Read the chapter’s December 16 Instagram caption in signed-in Chrome. It announces winter break until the week of January 4 and lists the Christmas relay and self-guided Legcember challenge separately."
+          },
+          {
+            "source_id": "src-0a16d1d3be71",
+            "method": "page",
+            "notes": "The signed-in profile shows standing Tuesday track at Kezar, with 6:28 AM in the bio. It does not establish a December 29 workout."
+          },
+          {
+            "source_id": "src-b68f9f8d4dda",
+            "method": "page",
+            "notes": "The public chapter list shows the December challenge and the January 6 PR Day workout. There is no dated December 29 track meetup in the visible list."
           }
         ]
       }
@@ -6058,7 +6180,8 @@
       "src-2a7f7b4e00b1",
       "src-a739c48d00bd",
       "src-6bd9b2421d9e",
-      "src-29da184908d7"
+      "src-29da184908d7",
+      "src-bdf3386d9d11"
     ],
     "notes": "The organizer’s Strava cards roll to the next Tuesday, Wednesday and Friday occurrences. Check the date in each card and the organizer calendar for exceptions. Pac Run Club is distinct from Pack Run Club.",
     "research_log": [
@@ -6332,6 +6455,28 @@
             "source_id": "src-870f1f73d8fb",
             "method": "unavailable",
             "notes": "Signed-out public request yielded no usable schedule details. Insufficient public page text; may require browser or sign-in."
+          }
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "summary": "PAC paused all runs through year-end, including December 29. The organizer names Tuesday, January 5 at 7 AM in Lafayette Park as the return.",
+        "next_steps": "Check the organizer's Instagram and Strava before January 5 for any change to the restart or meeting point.",
+        "source_checks": [
+          {
+            "source_id": "src-bdf3386d9d11",
+            "method": "page",
+            "notes": "Read the individual organizer reel caption in signed-in Chrome. It says the club has finished its 2026 runs and returns January 5 at 7 AM in Lafayette Park."
+          },
+          {
+            "source_id": "src-2a7f7b4e00b1",
+            "method": "restricted",
+            "notes": "The signed-out club page shows the standing Tuesday 7 AM run, 3 miles at roughly 9–11 minutes per mile. Its upcoming event details require login."
+          },
+          {
+            "source_id": "src-870f1f73d8fb",
+            "method": "page",
+            "notes": "Read the rendered organizer site. Its regular meeting point is the Lafayette Park playground and the route ends near Fillmore Street in the Marina. The club says the run is free and no RSVP is needed."
           }
         ]
       }

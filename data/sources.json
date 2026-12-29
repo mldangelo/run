@@ -5449,5 +5449,91 @@
       "event"
     ],
     "access": "public"
+  },
+  {
+    "id": "src-b31f607f2f53",
+    "url": "https://www.meetup.com/runbrc/",
+    "authority": "club",
+    "roles": [
+      "calendar",
+      "discovery",
+      "updates"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-100b4d4797c6",
+    "url": "https://www.meetup.com/runbrc/events/317762574/",
+    "authority": "club",
+    "roles": [
+      "event"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-bdf3386d9d11",
+    "url": "https://www.instagram.com/pacrunclub/reel/DhPO8vqNOKU/",
+    "authority": "club",
+    "roles": [
+      "event",
+      "updates"
+    ],
+    "access": "restricted"
+  },
+  {
+    "id": "src-fc34c6ff2522",
+    "url": "https://www.instagram.com/novemberprojectsf/p/DhBrAU-mBzC/",
+    "authority": "club",
+    "roles": [
+      "updates"
+    ],
+    "access": "restricted"
+  },
+  {
+    "id": "src-81933c2521ef",
+    "url": "https://www.strava.com/clubs/marinarunclub",
+    "authority": "club",
+    "roles": [
+      "calendar",
+      "updates"
+    ],
+    "access": "login_for_events"
+  },
+  {
+    "id": "src-817361a1d5e9",
+    "url": "https://www.oddsrunning.com/events/35e15372-0ee8-4f22-bc08-e12ee081c183",
+    "authority": "secondary",
+    "roles": [
+      "event",
+      "discovery"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-2a7675fdc26f",
+    "url": "https://www.oddsrunning.com/clubs/marina-run-club",
+    "authority": "secondary",
+    "roles": [
+      "discovery"
+    ],
+    "access": "public"
+  },
+  {
+    "id": "src-bcc530f87e25",
+    "url": "https://www.instagram.com/excelsior_rc/",
+    "authority": "club",
+    "roles": [
+      "updates"
+    ],
+    "access": "restricted"
+  },
+  {
+    "id": "src-1a39592a8beb",
+    "url": "https://www.instagram.com/excelsior_rc/p/DhTVyTdI8W2/",
+    "authority": "club",
+    "roles": [
+      "updates"
+    ],
+    "access": "restricted"
   }
 ]
