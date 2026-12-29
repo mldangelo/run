@@ -49,6 +49,13 @@
     "description": "Bay Area social running crew; recent organizer events are in San Jose and the South Bay."
   },
   {
+    "id": "berkeley-running-club",
+    "name": "Berkeley Running Club",
+    "user_supplied_name": "Berkeley Running Club",
+    "geography": "Bay Area",
+    "description": "Berkeley group with morning runs at the Marina and trail runs in Tilden Park. Walkers and runners of all paces are welcome."
+  },
+  {
     "id": "black-girls-run-san-francisco-bay-area",
     "name": "Black Girls Run! San Francisco / Bay Area",
     "user_supplied_name": "Black Girls Run! Bay Area",

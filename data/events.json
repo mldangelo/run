@@ -8597,5 +8597,79 @@
     "timezone": "America/Los_Angeles",
     "source_id": "src-0d722249b9e0",
     "checked_on": "2026-12-28"
+  },
+  {
+    "id": "evt-9f632c6aee4f",
+    "club_id": "berkeley-running-club",
+    "title": "Berkeley Marina Tuesday Morning Run",
+    "starts_at_local": "2026-12-29T07:00",
+    "ends_at_local": "2026-12-29T08:00",
+    "status": "published",
+    "location": "Gravel lot across from the DoubleTree entrance, 200 Marina Blvd, Berkeley",
+    "meeting_options": [
+      {
+        "local_time": "06:30",
+        "location": "Gravel lot across from the DoubleTree entrance, 200 Marina Blvd, Berkeley",
+        "details": "Early group"
+      }
+    ],
+    "location_info": {
+      "area": "bay",
+      "directions_query": "DoubleTree by Hilton Berkeley Marina, 200 Marina Blvd, Berkeley, CA"
+    },
+    "notes": "The 7 AM group leaves promptly. Groups split by pace and route, with optional coffee afterward at Peet’s on Fourth Street.",
+    "research_notes": "The organizer’s December 29 Meetup description gives the gravel lot across from the hotel entrance, rather than the lobby.",
+    "run_details": {
+      "distances": [
+        {
+          "label": "2, 4, 5, 6 or 8 miles",
+          "min_miles": 2,
+          "max_miles": 8
+        }
+      ],
+      "pace": "All paces and walkers welcome",
+      "rsvp": "RSVP on Meetup if you plan to attend. The organizer welcomes drop-ins.",
+      "participation": "open",
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-100b4d4797c6",
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "evt-6f17b71d3b51",
+    "club_id": "pac-run-club",
+    "title": "Tuesday Morning Run",
+    "starts_at_local": "2027-01-05T07:00",
+    "status": "published",
+    "location": "Lafayette Park playground, San Francisco",
+    "location_info": {
+      "area": "sf",
+      "neighborhood": "Pacific Heights",
+      "directions_query": "Lafayette Park playground, Gough Street and Washington Street, San Francisco"
+    },
+    "notes": "First run back after the holiday break. The route ends in the Marina near Fillmore Street. Runners can take the bus back uphill.",
+    "research_notes": "The organizer’s year-end reel gives the January 5 date, 7 AM start and Lafayette Park. The organizer website specifies the playground and describes the usual route. Pace and distance are from the club's public Strava description.",
+    "run_details": {
+      "distances": [
+        {
+          "label": "About 3 miles",
+          "min_miles": 3,
+          "max_miles": 3
+        }
+      ],
+      "pace": "About 9–11 minutes per mile",
+      "cost": "Free",
+      "rsvp": "No RSVP required",
+      "participation": "open",
+      "meeting_point": "listed"
+    },
+    "timezone": "America/Los_Angeles",
+    "source_id": "src-bdf3386d9d11",
+    "checked_on": "2026-12-28",
+    "additional_source_ids": [
+      "src-870f1f73d8fb",
+      "src-2a7f7b4e00b1"
+    ]
   }
 ]
