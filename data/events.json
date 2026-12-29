@@ -8642,14 +8642,14 @@
     "title": "Tuesday Morning Run",
     "starts_at_local": "2027-01-05T07:00",
     "status": "published",
-    "location": "Lafayette Park playground, San Francisco",
+    "location": "Lafayette Park playground, 2101 Washington St, San Francisco",
     "location_info": {
       "area": "sf",
       "neighborhood": "Pacific Heights",
-      "directions_query": "Lafayette Park playground, Gough Street and Washington Street, San Francisco"
+      "directions_query": "2101 Washington St, San Francisco, CA 94109"
     },
     "notes": "First run back after the holiday break. The route ends in the Marina near Fillmore Street. Runners can take the bus back uphill.",
-    "research_notes": "The organizer’s year-end reel gives the January 5 date, 7 AM start and Lafayette Park. The organizer website specifies the playground and describes the usual route. Pace and distance are from the club's public Strava description.",
+    "research_notes": "The organizer’s year-end reel gives the January 5 date, 7 AM start and Lafayette Park. The public Strava event header confirms the time and gives 2101 Washington St as the meetup address. The club website specifies the playground and usual route. Pace and distance are from the club's public Strava description. The Strava series link advances to later Tuesday runs.",
     "run_details": {
       "distances": [
         {
@@ -8668,6 +8668,7 @@
     "source_id": "src-bdf3386d9d11",
     "checked_on": "2026-12-28",
     "additional_source_ids": [
+      "src-a739c48d00bd",
       "src-870f1f73d8fb",
       "src-2a7f7b4e00b1"
     ]
