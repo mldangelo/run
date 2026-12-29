@@ -6479,6 +6479,18 @@
             "notes": "Read the rendered organizer site. Its regular meeting point is the Lafayette Park playground and the route ends near Fillmore Street in the Marina. The club says the run is free and no RSVP is needed."
           }
         ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "summary": "The individual Pac AM Strava event confirms the January 5 restart at 7 AM and gives the meetup address as 2101 Washington St.",
+        "next_steps": "Recheck the individual Strava header before January 5. It is a rolling Tuesday event link, so keep the Instagram holiday announcement as the dated source for this restart.",
+        "source_checks": [
+          {
+            "source_id": "src-a739c48d00bd",
+            "method": "page",
+            "notes": "Opened the public event header directly in signed-out Chrome. It displays Jan 5, Tuesday, 7:00 AM, and 2101 Washington St, San Francisco, CA 94109. Route and discussion details require sign-in. The organizer's holiday announcement supplies the year and corroborates the park and start time."
+          }
+        ]
       }
     ]
   },
